@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Papaya – Projects</title>
+<link rel="stylesheet" href="mobile-preview/fonts.css">
+<style>
+:root { --o: #FF5F42; --n: #0A092B; --n2: #15143F; --g: #B7B7B7; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--n); color: #fff; font-family: "Papaya Font", system-ui, -apple-system, "Segoe UI", sans-serif; }
+.in { max-width: 1100px; margin: 0 auto; padding: clamp(48px, 8vw, 120px) max(20px, env(safe-area-inset-right, 0px)) 80px max(20px, env(safe-area-inset-left, 0px)); }
+.lg { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 26px; }
+.lg svg { width: 26px; height: 26px; color: var(--o); }
+h1 { font-family: BigNoodleTitling, Impact, "Arial Narrow", sans-serif; font-weight: 400; font-size: clamp(64px, 10vw, 140px); line-height: .85; margin: 32px 0 16px; letter-spacing: .01em; }
+.lead { font-size: 19px; line-height: 1.5; color: rgba(255,255,255,.75); max-width: 52ch; margin: 0 0 56px; }
+.list { display: grid; gap: 2px; }
+a.p { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 24px; align-items: center; padding: 28px 28px; background: var(--n2); color: #fff; text-decoration: none; box-shadow: inset 4px 0 0 var(--c, var(--o)); transition: background .2s; }
+a.p:hover { background: #1f1e55; }
+a.p:focus-visible { outline: 2px solid var(--o); outline-offset: 2px; }
+.p .n { font-family: BigNoodleTitling, Impact, sans-serif; font-size: 44px; line-height: .8; color: var(--o); }
+.p h2 { margin: 0 0 6px; font-size: 22px; }
+.p p { margin: 0; font-size: 16px; color: rgba(255,255,255,.7); line-height: 1.45; }
+.p i { font-style: normal; font-size: 22px; transition: transform .2s; }
+a.p:hover i { transform: translateX(4px); }
+.foot { margin-top: 56px; font-size: 14px; color: var(--g); }
+@media (max-width: 600px) { a.p { grid-template-columns: 44px minmax(0, 1fr); padding: 22px 18px; gap: 16px; } .p i { display: none; } .p .n { font-size: 34px; } }
+</style>
+<div class="in">
+  <span class="lg"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="pm"><rect width="100" height="100" fill="#fff"/><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/></mask></defs><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#pm)"/></svg>papaya</span>
+  <h1>Projects</h1>
+  <p class="lead">Design work for Papaya Games by Moveo Creative. Each project opens in its own page.</p>
+  <div class="list">
+    <a class="p" href="website-redesign/"><span class="n">01</span><div><h2>Website redesign</h2><p>The new homepage and the Solitaire, Bingo and Bubble Cash game pages.</p></div><i>→</i></a>
+    <a class="p" href="mobile-preview/" style="--c:#3E7BFF"><span class="n">02</span><div><h2>Mobile preview</h2><p>The website inside a phone frame, for presenting. On a phone it opens full screen.</p></div><i>→</i></a>
+    <a class="p" href="brand-language/" style="--c:#12A06E"><span class="n">03</span><div><h2>Brand language</h2><p>Colours, type, components and voice for one Papaya language across all games.</p></div><i>→</i></a>
+  </div>
+  <p class="foot">Moveo Creative · Papaya Games</p>
+</div>

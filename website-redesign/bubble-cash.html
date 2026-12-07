@@ -1,5 +1,9 @@
+<!doctype html>
+<html lang="en">
 <meta charset="utf-8">
-<title>Papaya Video Hero</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Bubble Cash – Papaya</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <style>
@@ -228,7 +232,7 @@ footer.site nav { display: flex; flex-wrap: wrap; gap: 6px 20px; }
 @media (max-width: 760px) { .pick-stick { --ph: min(36svh, 310px); } .pscene.on .ph.a { transform: translate3d(-50%, 0, 0) rotateY(22deg) rotateZ(-8deg); } .pscene.on .ph.b { transform: translate3d(24%, 8%, 0) rotateY(-18deg) rotateZ(7deg); } .bgame .bh span:first-child { display: none; } }
 .pbg { position: absolute; inset: 0; opacity: 0; transition: opacity .7s; }
 .pbg.on { opacity: 1; }
-.pbg:nth-of-type(1) { background: #12A06E; }
+.pbg:nth-of-type(1) { background: #3E7BFF; }
 .pbg:nth-of-type(2) { background: #FF5F42; }
 .pbg:nth-of-type(3) { background: #FFFFFF; }
 .pbig { position: absolute; left: 0; right: 0; top: 7%; height: 52%; display: grid; place-items: center; overflow: visible; opacity: 0; transform: translateY(40px); transition: opacity .6s, transform .8s cubic-bezier(.2,.8,.2,1); pointer-events: none; color: #0A092B; }
@@ -474,6 +478,552 @@ footer.fx .flogo { font-size: 30px; }
 .nv .dd:has(.g[style*="12A06E"]:hover), .nv .dd:has(.g[style*="12A06E"]:focus-visible) { border-top-color: rgb(18,160,110); }
 .nv .dd:has(.g[style*="FF5F42"]:hover), .nv .dd:has(.g[style*="FF5F42"]:focus-visible) { border-top-color: rgb(255,95,66); }
 .nv .dd:has(.g[style*="3E7BFF"]:hover), .nv .dd:has(.g[style*="3E7BFF"]:focus-visible) { border-top-color: rgb(62,123,255); }
+
+/* ================= GAME PAGE: SOLITAIRE CASH ================= */
+.gp { --gc: #3E7BFF; --gc-d: #2457C9; }
+/* hero */
+.c1 .hero.gh { background: var(--gc); min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+.gh .gstage { position: relative; flex: 1; min-height: 420px; overflow: hidden; }
+.gh .gbig { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; color: #0A092B; z-index: 3; }
+.gh .gbig span { font-family: var(--display); white-space: nowrap; line-height: .8; letter-spacing: .01em; text-align: center; font-size: 19vw; }
+.gh .gbig .w { font-style: normal; }
+.gh .pscene { z-index: 2; }
+.gh .gcap { background: #000; color: #fff; padding-block: 26px 28px; position: relative; z-index: 3; }
+.gh .gcap .inner { display: grid; grid-template-columns: auto minmax(0,1fr) auto; column-gap: 36px; align-items: end; }
+.gh .gcap .dl { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #fff; opacity: .8; }
+.gh .gcap h1 { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 4vw, 64px); line-height: .9; letter-spacing: .015em; margin: 6px 0 0; }
+.gh .gcap p { margin: 0; max-width: 52ch; color: rgba(255,255,255,.88); border-left: 1px solid rgba(255,255,255,.3); padding-left: 24px; font-size: 16px; }
+.gh .gcap .dlone { background: #FF5F42; color: #0A092B; }
+.gh .gcap .dlone:hover { background: #fff; color: #0A092B; }
+.gh .gtip { position: absolute; z-index: 4; left: 50%; bottom: 18px; transform: translateX(-50%); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(10,9,43,.7); pointer-events: none; white-space: nowrap; }
+@media (max-width: 760px) {
+  .gh .gbig span { font-size: 27vw; }
+  .gh .gbig .w { display: block; height: 0; overflow: hidden; }
+  .gh .gcap .inner { grid-template-columns: 1fr; row-gap: 14px; }
+  .gh .gcap p { border-left: 0; padding-left: 0; font-size: 15px; }
+  .gh .gcap .dlone { justify-self: start; }
+  .gh .gtip { display: none; }
+}
+
+/* shared section heads */
+.gsec { padding-block: clamp(72px, 9vw, 140px); }
+.gsec .gh2 { font-family: var(--display); font-weight: 400; font-size: clamp(56px, 7vw, 120px); line-height: .9; letter-spacing: .015em; margin: 12px 0 0; text-wrap: balance; }
+.gsec .glede { font-size: clamp(16px, 1.3vw, 20px); max-width: 52ch; margin: 18px 0 0; }
+
+/* how it works: reuse .why, white */
+.why.ghow .l .eyebrow { color: #FF5F42; }
+.ghow .qr { margin-top: 28px; width: 132px; aspect-ratio: 1; background: #0A092B; display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; padding: 10px; }
+.ghow .qr i { background: #fff; }
+.ghow .qr i.o { background: transparent; }
+.ghow .qrnote { font-size: 12px; color: rgba(10,9,43,.55); margin-top: 8px; }
+@media (max-width: 760px) { .ghow .qr { display: none; } .ghow .qrnote { display: none; } }
+
+/* numbers */
+.gnum { background: #0A092B; color: #fff; }
+.gnum .row { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); }
+.gnum .row > div { padding: clamp(28px, 4vw, 56px) clamp(16px, 2.5vw, 40px); border-left: 1px solid rgba(255,255,255,.14); }
+.gnum .row > div:first-child { border-left: 0; padding-left: 0; }
+.gnum b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(72px, 10vw, 170px); line-height: .85; color: #FF5F42; letter-spacing: .01em; }
+.gnum span { display: block; margin-top: 12px; font-size: clamp(14px, 1.2vw, 18px); color: #B7B7B7; }
+.gnum .gh2 { margin-bottom: clamp(24px, 4vw, 56px); }
+@media (max-width: 760px) {
+  .gnum .row { grid-template-columns: 1fr; }
+  .gnum .row > div { border-left: 0; border-top: 1px solid rgba(255,255,255,.14); padding: 20px 0; display: grid; grid-template-columns: 132px minmax(0,1fr); align-items: center; gap: 12px; }
+  .gnum .row > div:first-child { border-top: 0; }
+  .gnum b { font-size: 72px; }
+  .gnum span { margin: 0; }
+}
+
+/* features: sticky phone */
+.gfeat { background: var(--gc); color: #0A092B; }
+.gfeat .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(32px, 6vw, 120px); }
+.gfeat .sticky { position: sticky; top: 90px; height: calc(100vh - 120px); display: grid; place-items: center; }
+.gfeat .phone { width: min(300px, 70%); aspect-ratio: 9 / 19; background: #0A092B; border: 10px solid #0A092B; border-radius: 34px; position: relative; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.25); }
+.gfeat .scr { position: absolute; inset: 0; background: #0A092B; color: #fff; opacity: 0; transition: opacity .45s; display: flex; flex-direction: column; padding: 16px 14px; gap: 10px; font-size: 12px; }
+.gfeat .scr.on { opacity: 1; }
+.gfeat .scr .bar { display: flex; justify-content: space-between; font-weight: 700; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.7); }
+.gfeat .scr .ttl { font-family: var(--display); font-size: 34px; line-height: .9; color: #fff; }
+.gfeat .scr .lb { display: flex; flex-direction: column; gap: 6px; }
+.gfeat .scr .lb div { display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,.07); padding: 8px; }
+.gfeat .scr .lb i { width: 22px; height: 22px; border-radius: 50%; background: #FF5F42; flex: none; }
+.gfeat .scr .lb span { margin-left: auto; font-weight: 700; }
+.gfeat .scr .prize { margin-top: auto; background: #FF5F42; color: #0A092B; font-family: var(--display); font-size: 30px; text-align: center; padding: 10px 0 6px; }
+.gfeat .scr .team { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.gfeat .scr .team div { aspect-ratio: 1; background: rgba(255,255,255,.07); display: grid; place-items: center; }
+.gfeat .scr .team i { width: 46%; aspect-ratio: 1; border-radius: 50%; background: var(--c, #19D3A2); }
+.gfeat .scr .world { flex: 1; position: relative; background: linear-gradient(180deg, #1c1a5c, #3E7BFF); }
+.gfeat .scr .world i { position: absolute; bottom: 0; width: 18%; background: #FFD23F; }
+.gfeat .scr .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.gfeat .scr .cards div { aspect-ratio: 5/7; background: #fff; color: #d4281a; display: grid; place-items: center; font-family: var(--display); font-size: 22px; }
+.gfeat .scr .cards div.k { background: rgba(255,255,255,.1); color: rgba(255,255,255,.35); }
+.gfeat .pnote { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; font-size: 10px; color: rgba(255,255,255,.4); letter-spacing: .1em; text-transform: uppercase; }
+.gfeat .list { padding-block: 12vh; }
+.gfeat .f { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; border-top: 1px solid rgba(10,9,43,.2); opacity: .35; transition: opacity .4s; }
+.gfeat .f.on { opacity: 1; }
+.gfeat .f .n { font-family: var(--display); font-size: clamp(36px, 3.4vw, 56px); line-height: .8; color: #fff; }
+.gfeat .f h3 { font-family: var(--display); font-weight: 400; font-size: clamp(52px, 6vw, 104px); line-height: .88; letter-spacing: .015em; margin: 14px 0 14px; }
+.gfeat .f p { font-size: clamp(16px, 1.3vw, 20px); max-width: 40ch; margin: 0; color: rgba(10,9,43,.8); }
+.gfeat .head { padding-top: clamp(72px, 9vw, 140px); }
+.gfeat .head .eyebrow { color: #0A092B; }
+@media (max-width: 760px) {
+  .gfeat .grid { grid-template-columns: 1fr; gap: 0; }
+  .gfeat .sticky { top: 56px; height: 46vh; z-index: 2; background: var(--gc); }
+  .gfeat .phone { width: auto; height: 88%; }
+  .gfeat .list { padding-block: 0 8vh; }
+  .gfeat .f { min-height: 48vh; opacity: 1; }
+}
+
+.gfeat .scr .lb div { white-space: nowrap; }
+@media (max-width: 760px) { .gfeat .scr { font-size: 10px; padding: 12px 10px; gap: 7px; } .gfeat .scr .ttl { font-size: 26px; } .gfeat .scr .lb div { padding: 6px; } .gfeat .scr .lb i { width: 16px; height: 16px; } .gfeat .scr .prize { font-size: 22px; } }
+/* money + withdrawals */
+.gcash { background: #fff; color: #0A092B; }
+.gcash .grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
+.gcash .grid > div { padding: clamp(28px, 4vw, 64px) clamp(0px, 4vw, 64px) clamp(28px, 4vw, 64px) 0; }
+.gcash .grid > div + div { border-left: 1px solid rgba(10,9,43,.14); padding-left: clamp(24px, 4vw, 64px); padding-right: 0; }
+.gcash h3 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 5vw, 88px); line-height: .9; margin: 10px 0 16px; letter-spacing: .015em; }
+.gcash p { font-size: clamp(16px, 1.25vw, 19px); color: rgba(10,9,43,.75); max-width: 44ch; margin: 0; }
+.gcash .pay { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+.gcash .pay span { border: 1px solid #0A092B; padding: 9px 14px 7px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.gcash .big { font-family: var(--display); font-size: clamp(90px, 12vw, 200px); line-height: .8; color: #FF5F42; margin-top: 20px; }
+@media (max-width: 760px) {
+  .gcash .grid { grid-template-columns: 1fr; }
+  .gcash .grid > div, .gcash .grid > div + div { padding: 32px 0; border-left: 0; }
+  .gcash .grid > div + div { border-top: 1px solid rgba(10,9,43,.14); }
+}
+
+/* faq */
+.gfaq { background: #0A092B; color: #fff; }
+.gfaq .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 90px); }
+.gfaq details { border-top: 1px solid rgba(255,255,255,.14); }
+.gfaq details:last-child { border-bottom: 1px solid rgba(255,255,255,.14); }
+.gfaq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px 0 20px; font-family: var(--display); font-size: clamp(26px, 2.4vw, 38px); line-height: 1; letter-spacing: .015em; }
+.gfaq summary::-webkit-details-marker { display: none; }
+.gfaq summary::after { content: "+"; font-family: var(--body); font-size: 28px; color: #FF5F42; transition: transform .25s; flex: none; }
+.gfaq details[open] summary::after { transform: rotate(45deg); }
+.gfaq summary:hover { color: #FF5F42; }
+.gfaq details p { margin: 0 0 24px; color: #B7B7B7; max-width: 60ch; font-size: 16px; }
+.gfaq .help { margin-top: 28px; color: #B7B7B7; font-size: 15px; }
+.gfaq .help a { color: #fff; }
+@media (max-width: 760px) { .gfaq .grid { grid-template-columns: 1fr; } }
+
+/* community */
+.gcom { background: #000; color: #fff; }
+.gcom .row { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); margin-top: clamp(28px, 4vw, 56px); }
+.gcom a { display: flex; flex-direction: column; gap: 40px; justify-content: space-between; min-height: 200px; padding: 24px; color: #fff; text-decoration: none; border: 1px solid rgba(255,255,255,.16); margin-left: -1px; transition: background .2s, color .2s; }
+.gcom a b { font-family: var(--display); font-weight: 400; font-size: clamp(34px, 3vw, 48px); line-height: .9; letter-spacing: .02em; }
+.gcom a span { font-size: 15px; color: #B7B7B7; }
+.gcom a i { font-style: normal; color: #FF5F42; font-size: 22px; }
+.gcom a:hover { background: #FF5F42; color: #0A092B; }
+.gcom a:hover span, .gcom a:hover i { color: #0A092B; }
+.gcom .top { display: flex; justify-content: space-between; align-items: flex-start; }
+@media (max-width: 760px) { .gcom .row { grid-template-columns: 1fr 1fr; } .gcom a { min-height: 150px; padding: 18px; gap: 24px; margin-top: -1px; } }
+
+/* more games */
+.gmore { background: #0A092B; }
+.gmore .row { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0; margin-top: clamp(28px, 4vw, 56px); }
+.gmore a { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-height: clamp(280px, 30vw, 460px); padding: clamp(22px, 3vw, 44px); text-decoration: none; overflow: hidden; }
+.gmore a.bingo { background: #FF5F42; color: #0A092B; }
+.gmore a.bub { background: #fff; color: #0A092B; }
+.gmore a .bg { position: absolute; right: -4%; bottom: -10%; font-family: var(--display); font-size: clamp(160px, 22vw, 360px); line-height: .8; opacity: .12; pointer-events: none; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.gmore a:hover .bg { transform: translateX(-4%); }
+.gmore a .dl { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.gmore a h3 { font-family: var(--display); font-weight: 400; font-size: clamp(56px, 6vw, 110px); line-height: .85; margin: 8px 0 0; letter-spacing: .015em; }
+.gmore a p { max-width: 40ch; margin: 14px 0 0; font-size: 16px; }
+.gmore a .go { align-self: flex-start; margin-top: 28px; background: #0A092B; color: #fff; padding: 14px 22px 12px; font-weight: 700; font-size: 15px; display: inline-flex; gap: 12px; }
+.gmore a:hover .go { background: #000; }
+.gmore .head { color: #fff; }
+.gfaq.gsec, .gcom.gsec, .gmore.gsec, .gcash.gsec, .gnum.gsec { padding-top: clamp(72px, 9vw, 140px); padding-bottom: clamp(72px, 9vw, 140px); }
+@media (max-width: 760px) { .gmore .row { grid-template-columns: 1fr; } }
+
+/* ===== option A ===== */
+.gstrip { background: #0A092B; color: #fff; padding-block: 34px; }
+.gstrip .inner { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, 1fr)); align-items: center; }
+.gstrip h2 { font-family: var(--display); font-weight: 400; font-size: clamp(28px, 2.4vw, 40px); line-height: .95; margin: 0; letter-spacing: .015em; max-width: 12ch; }
+.gstrip .s { padding-left: clamp(16px, 2.5vw, 40px); border-left: 1px solid rgba(255,255,255,.14); }
+.gstrip b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(44px, 4.4vw, 72px); line-height: .85; color: #FF5F42; }
+.gstrip span { display: block; margin-top: 6px; font-size: 14px; color: #B7B7B7; }
+@media (max-width: 760px) {
+  .gstrip { padding-block: 26px; }
+  .gstrip .inner { grid-template-columns: repeat(3, minmax(0,1fr)); row-gap: 18px; }
+  .gstrip h2 { grid-column: 1 / -1; max-width: none; font-size: 30px; }
+  .gstrip .s { padding-left: 12px; } .gstrip .s:nth-child(2) { border-left: 0; padding-left: 0; }
+  .gstrip b { font-size: 40px; } .gstrip span { font-size: 12px; }
+}
+.gf1 { padding-block: clamp(72px, 9vw, 140px); }
+.gf1 .grid2 { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 120px); align-items: center; }
+.gf1 .phone { width: min(300px, 80%); margin: 0 auto; }
+.gf1 .eyebrow { color: #0A092B; }
+.gf1 .rowsf { margin-top: clamp(24px, 3vw, 40px); }
+.gf1 .fr { position: relative; display: grid; grid-template-columns: clamp(44px, 4vw, 64px) minmax(0,1fr); gap: 16px; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid rgba(10,9,43,.2); padding: 20px 0 18px; cursor: pointer; color: #0A092B; font: inherit; opacity: .5; transition: opacity .3s; }
+.gf1 .fr:last-child { border-bottom: 1px solid rgba(10,9,43,.2); }
+.gf1 .fr:hover, .gf1 .fr.on { opacity: 1; }
+.gf1 .fr::after { content: ""; position: absolute; left: 0; top: -1px; height: 2px; width: 0; background: #0A092B; }
+.gf1 .fr.on::after { animation: gfbar var(--dur, 4.5s) linear forwards; }
+.gf1.paused .fr.on::after { animation-play-state: paused; }
+@keyframes gfbar { to { width: 100%; } }
+.gf1 .fr .n { font-family: var(--display); font-size: clamp(30px, 2.6vw, 42px); line-height: .85; color: #fff; }
+.gf1 .fr h3 { font-family: var(--display); font-weight: 400; font-size: clamp(32px, 3vw, 50px); line-height: .9; letter-spacing: .015em; margin: 0; }
+.gf1 .fr p { margin: 0; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .4s, opacity .4s, margin .4s; font-size: clamp(15px, 1.2vw, 18px); color: rgba(10,9,43,.8); max-width: 46ch; }
+.gf1 .fr.on p { max-height: 90px; opacity: 1; margin-top: 8px; }
+@media (prefers-reduced-motion: reduce) { .gf1 .fr.on::after { animation: none; width: 100%; } }
+@media (max-width: 760px) {
+  .gf1 .grid2 { grid-template-columns: 1fr; }
+  .gf1 .phone { width: auto; height: 340px; }
+  .gf1 .fr p { font-size: 15px; }
+}
+.gget { background: #000; color: #fff; }
+.gget .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 120px); align-items: start; }
+.gget .qrb { display: flex; gap: 18px; align-items: flex-end; margin-top: 32px; }
+.gget .qr { width: 132px; aspect-ratio: 1; background: #fff; display: grid; grid-template-columns: repeat(9, 1fr); gap: 3px; padding: 10px; }
+.gget .qr i { background: #0A092B; } .gget .qr i.o { background: transparent; }
+.gget .qrb small { font-size: 12px; color: #B7B7B7; max-width: 16ch; }
+.gget .st { display: grid; grid-template-columns: clamp(52px, 5vw, 80px) minmax(0,1fr); gap: 16px; padding-block: clamp(20px, 2vw, 30px); border-top: 1px solid rgba(255,255,255,.14); }
+.gget .st:last-of-type { border-bottom: 1px solid rgba(255,255,255,.14); }
+.gget .st .n { font-family: var(--display); font-size: clamp(40px, 3.6vw, 58px); line-height: .8; color: #FF5F42; }
+.gget .st h3 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 2.8vw, 46px); line-height: .9; margin: 0 0 6px; letter-spacing: .015em; }
+.gget .st p { margin: 0; color: #B7B7B7; font-size: 16px; }
+.gget .mob { display: none; }
+.gget .dlone { align-items: center; justify-content: space-between; gap: 18px; min-width: 170px; padding: 16px 30px; background: #FF5F42; color: #000; font-weight: 800; font-size: 15px; text-decoration: none; }
+.gget .dlone i { font-style: normal; }
+.gget .dlone:hover { background: #fff; }
+.gget .meta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px 28px; font-size: 14px; color: #B7B7B7; }
+.gget .meta b { color: #fff; font-weight: 700; margin-right: 8px; }
+.gget .meta a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.3); }
+.gget .meta a:hover { color: #FF5F42; border-color: #FF5F42; }
+@media (max-width: 760px) {
+  .gget .grid { grid-template-columns: 1fr; }
+  .gget .qrb { display: none; }
+  .gget .mob { display: inline-flex; margin-top: 24px; }
+  .gget .meta { flex-direction: column; }
+}
+
+/* ===== A+B: game world + playable hero ===== */
+.gh .gstage { display: flex; flex-direction: column; }
+.gh .gbig { position: relative; inset: auto; flex: 0 0 26%; min-height: 120px; }
+.golf { position: relative; z-index: 4; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(14px, 2vh, 24px); padding: 8px 16px 22px; --cw: clamp(64px, 6.4vw, 108px); --ch: calc(var(--cw) * 1.4); color: #0A092B; }
+.golf .hud { display: flex; gap: clamp(18px, 3vw, 44px); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.golf .hud b { font-family: var(--display); font-weight: 400; font-size: clamp(22px, 1.8vw, 30px); letter-spacing: .02em; margin-left: 6px; vertical-align: -3px; }
+.golf .hud .hot b { color: #fff; }
+.golf .tab { display: flex; gap: clamp(8px, 1vw, 16px); }
+.golf .col { width: var(--cw); display: flex; flex-direction: column; min-height: var(--ch); }
+.golf .col .cd + .cd { margin-top: calc(var(--ch) * -.68); }
+.golf .cd { position: relative; width: var(--cw); height: var(--ch); background: #fff; border-radius: 5px; box-shadow: 0 2px 0 rgba(10,9,43,.18), 0 8px 16px rgba(10,9,43,.12); color: #0A092B; font-family: var(--display); line-height: 1; border: 0; padding: 0; cursor: default; flex: none; }
+.golf .cd.r { color: #E8302B; }
+.golf .cd .tl { position: absolute; left: 7%; top: 5%; font-size: calc(var(--cw) * .3); text-align: center; }
+.golf .cd .tl small { display: block; font-family: var(--body); font-size: .8em; margin-top: 2px; }
+.golf .cd .mid { position: absolute; right: 8%; bottom: 6%; font-family: var(--body); font-size: calc(var(--cw) * .42); }
+.golf .col .cd:last-child { cursor: pointer; }
+.golf .col .cd:last-child:hover { transform: translateY(-4px); box-shadow: 0 2px 0 rgba(10,9,43,.18), 0 14px 22px rgba(10,9,43,.22); }
+.golf .cd { transition: transform .15s, box-shadow .15s; }
+.golf .cd.ok { outline: 3px solid #FF5F42; outline-offset: 2px; }
+.golf .cd.no { animation: gno .3s; }
+@keyframes gno { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.golf .row2 { display: flex; align-items: center; gap: clamp(12px, 1.4vw, 20px); }
+.golf .stock { position: relative; width: var(--cw); height: var(--ch); border: 0; border-radius: 5px; cursor: pointer; background: #FF5F42; box-shadow: 0 2px 0 rgba(10,9,43,.18), 3px 3px 0 #fff, 4px 4px 0 rgba(10,9,43,.2); padding: 0; }
+.golf .stock::before { content: ""; position: absolute; inset: 6px; border: 2px solid #0A092B; background: repeating-linear-gradient(45deg, transparent 0 7px, rgba(10,9,43,.4) 7px 9px), repeating-linear-gradient(-45deg, transparent 0 7px, rgba(10,9,43,.4) 7px 9px); }
+.golf .stock i { position: absolute; right: -8px; top: -8px; background: #0A092B; color: #fff; font-style: normal; font-size: 12px; font-weight: 700; min-width: 24px; height: 24px; display: grid; place-items: center; padding: 0 5px; z-index: 1; }
+.golf .stock:disabled { opacity: .35; cursor: default; }
+.golf .waste { width: var(--cw); height: var(--ch); position: relative; }
+.golf .waste .cd { position: absolute; inset: 0; }
+.golf .waste .cd.in { animation: gin .25s ease-out; }
+@keyframes gin { from { transform: scale(1.12); } }
+.golf .hint { margin: 0; max-width: 22ch; font-size: 14px; font-weight: 600; line-height: 1.35; }
+.golf .fly { position: absolute; z-index: 6; pointer-events: none; transition: left .28s cubic-bezier(.3,.7,.2,1), top .28s cubic-bezier(.3,.7,.2,1), transform .28s; }
+.golf .pop { position: absolute; z-index: 7; pointer-events: none; font-family: var(--display); font-size: 30px; color: #fff; text-shadow: 0 2px 0 rgba(10,9,43,.35); animation: gpop .8s ease-out forwards; }
+@keyframes gpop { to { transform: translateY(-44px); opacity: 0; } }
+.golf .over { position: absolute; inset: 0; z-index: 8; display: grid; place-items: center; background: rgba(18,160,110,.88); }
+.golf .over[hidden] { display: none; }
+.golf .ob { background: #0A092B; color: #fff; padding: clamp(26px, 3vw, 44px); text-align: center; min-width: min(420px, 90%); }
+.golf .ob .dl { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #3E7BFF; }
+.golf .ob b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(72px, 8vw, 120px); line-height: .9; margin: 8px 0 6px; }
+.golf .ob p { margin: 0 0 22px; color: #B7B7B7; }
+.golf .obtn { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.golf .ob .dlone { display: inline-flex; align-items: center; gap: 18px; padding: 16px 30px; background: #FF5F42; color: #000; font-weight: 800; font-size: 15px; text-decoration: none; }
+.golf .ob .dlone i { font-style: normal; }
+.golf .ob .dlone:hover { background: #fff; }
+.golf .ob .again { font: inherit; font-weight: 700; font-size: 15px; padding: 16px 24px; background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.4); cursor: pointer; }
+.golf .ob .again:hover { border-color: #fff; }
+@media (max-width: 760px) {
+  .gh .gbig { flex-basis: 30%; }
+  .golf { --cw: calc((100vw - 32px - 6 * 6px) / 7); gap: 14px; padding-bottom: 18px; }
+  .golf .tab { gap: 6px; }
+  .golf .hud { gap: 16px; font-size: 10px; }
+  .golf .hint { font-size: 12px; }
+  .golf .cd .tl { font-size: calc(var(--cw) * .34); }
+}
+/* game colour world: the game colour replaces orange as the accent */
+.gp .gstrip b { color: #3E7BFF; }
+.gp .gget { background: #3E7BFF; color: #0A092B; }
+.gp .gget .eyebrow { color: #0A092B; }
+.gp .gget .st { border-color: rgba(10,9,43,.2) !important; }
+.gp .gget .st .n { color: #fff; }
+.gp .gget .st p, .gp .gget .meta, .gp .gget .qrb small { color: rgba(10,9,43,.75); }
+.gp .gget .meta b, .gp .gget .meta a { color: #0A092B; border-color: rgba(10,9,43,.3); }
+.gp .gget .qr { background: #0A092B; } .gp .gget .qr i { background: #fff; } .gp .gget .qr i.o { background: transparent; }
+.gp .gcash .eyebrow { color: #0A092B; }
+.gp .gcash h3::after { content: ""; display: block; width: 56px; height: 6px; background: #3E7BFF; margin-top: 14px; }
+.gp .gmore .eyebrow { color: #3E7BFF; }
+/* sub-nav */
+.gsub { position: fixed; left: 0; right: 0; top: var(--navH, 64px); z-index: 99; background: #3E7BFF; color: #0A092B; transform: translateY(calc(-100% - var(--navH, 64px))); visibility: hidden; transition: transform .3s, visibility 0s .3s; box-shadow: 0 1px 0 rgba(10,9,43,.2); }
+.gsub.on { transform: none; visibility: visible; transition: transform .3s; }
+.gsub .inner { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 36px); height: 52px; }
+.gsub .nm { font-family: var(--display); font-size: 26px; line-height: 1; letter-spacing: .02em; margin-right: auto; display: flex; align-items: center; gap: 10px; }
+.gsub .nm i { width: 10px; height: 10px; background: #0A092B; transform: rotate(45deg); }
+.gsub a.l { color: #0A092B; text-decoration: none; font-size: 14px; font-weight: 700; padding: 4px 0; border-bottom: 2px solid transparent; }
+.gsub a.l:hover, .gsub a.l.on { border-color: #0A092B; }
+.gsub .go { background: #0A092B; color: #fff; text-decoration: none; font-weight: 800; font-size: 14px; padding: 10px 18px; display: inline-flex; gap: 12px; }
+.gsub .go:hover { background: #000; }
+@media (max-width: 760px) { .gsub a.l { display: none; } .gsub .inner { height: 46px; } .gsub .nm { font-size: 22px; } .gsub .go { padding: 8px 14px; font-size: 13px; } }
+
+.nv .dd { border-top-color: rgb(18,160,110); }
+/* v10: caps only in BigNoodle headings */
+.gp .eyebrow, .hero.gh .gsubt .dl, .gp .gmore a .dl, .gp .gcash .pay span, .gp footer.fx h4 { text-transform: none; letter-spacing: .01em; }
+.gp .eyebrow, .hero.gh .gsubt .dl { font-size: 16px; font-weight: 600; }
+.gp .gmore a .dl { font-size: 14px; font-weight: 600; }
+.gp .gcash .pay span { font-size: 13px; }
+
+/* v9: game in a phone modal (desktop) */
+a[data-href]:not([href]) { cursor: pointer; }
+.pm { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: rgba(10,9,43,.82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); opacity: 0; transition: opacity .3s; padding: 24px; }
+.pm.on { opacity: 1; }
+.pm[hidden] { display: none; }
+.pm .pmw { display: flex; flex-direction: column; align-items: center; gap: 16px; transform: translateY(30px) scale(.96); transition: transform .45s cubic-bezier(.2,1.2,.4,1); }
+.pm.on .pmw { transform: none; }
+.pm .pmp { height: min(820px, calc(100vh - 120px)); aspect-ratio: 9 / 19.5; background: #1E1D4F; padding: 12px; border-radius: 52px; box-shadow: 0 50px 100px rgba(0,0,0,.6), inset 0 0 0 2px rgba(255,255,255,.1); position: relative; }
+.pm .pmp::before { content: ""; position: absolute; left: 50%; top: 22px; width: 96px; height: 26px; margin-left: -48px; background: #000; border-radius: 999px; z-index: 2; pointer-events: none; }
+.pm .pms { position: relative; width: 100%; height: 100%; border-radius: 42px; overflow: hidden; background: #3E7BFF; }
+.pm iframe { width: 100%; height: 100%; border: 0; display: block; background: #3E7BFF; }
+.pm .pmf { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; padding: 30px; color: #fff; }
+.pm.blocked .pmf { display: flex; } .pm.blocked iframe { visibility: hidden; }
+.pm .pmf b { font-family: var(--display); font-weight: 400; font-size: 44px; line-height: .9; }
+.pm .pmf p { margin: 0; font-size: 14px; color: rgba(255,255,255,.85); }
+.pm .pmbar { display: flex; gap: 10px; }
+.pm .pmx, .pm .pmo { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; font: inherit; font-weight: 700; font-size: 14px; text-decoration: none; cursor: pointer; }
+.pm .pmx { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); } .pm .pmx:hover { border-color: #fff; }
+.pm .pmo { background: #FF5F42; color: #000; border: 0; } .pm .pmo:hover { background: #fff; }
+
+/* v8: play entry in a phone */
+.gplay .grid > .kphone { justify-self: center; }
+.kphone { display: block; width: min(330px, 100%); text-decoration: none; background: #1E1D4F; padding: 12px; border-radius: 46px; box-shadow: 0 40px 80px rgba(0,0,0,.5), inset 0 0 0 2px rgba(255,255,255,.08); transition: transform .3s; }
+.kphone:hover { transform: translateY(-8px) rotate(-1.5deg); }
+.kphone:focus-visible { outline: 3px solid #FF5F42; outline-offset: 6px; }
+.kphone .kscr { display: flex; flex-direction: column; aspect-ratio: 9 / 19.5; background: #3E7BFF; border-radius: 36px; overflow: hidden; color: #fff; }
+.kphone .ksb { position: relative; display: flex; justify-content: space-between; align-items: center; padding: 14px 26px 6px; font-size: 12px; background: #2457C9; }
+.kphone .ksb::after { content: ""; position: absolute; left: 50%; top: 9px; width: 86px; height: 24px; margin-left: -43px; background: #000; border-radius: 999px; }
+.kphone .ksb i { width: 22px; height: 10px; border: 1.5px solid #fff; border-radius: 3px; position: relative; }
+.kphone .ksb i::after { content: ""; position: absolute; inset: 1.5px 5px 1.5px 1.5px; background: #fff; border-radius: 1px; }
+.kphone .khud { display: flex; justify-content: space-between; padding: 8px 18px 10px; background: #2457C9; font-size: 12px; color: rgba(255,255,255,.8); }
+.kphone .khud b { color: #fff; }
+.kphone .kboard { flex: 1; padding: 16px 8px; --kw: 37px; background: #3E7BFF; overflow: hidden; }
+.kphone .kboard .kc + .kc { margin-top: -38px; }
+.kphone .kboard .kc, .kphone .kboard .kw { padding: 3px 4px; font-size: 12px; border-radius: 3px; }
+.kphone .kboard .kfnd i { font-size: 13px; border-radius: 3px; }
+.kphone .kurl { display: flex; align-items: center; gap: 8px; margin: 0 10px 16px; padding: 6px 6px 6px 14px; background: rgba(10,9,43,.85); border-radius: 999px; font-size: 11.5px; color: #B7B7B7; }
+.kphone .kurl > span:first-child { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kphone .open { display: inline-flex; gap: 6px; background: #FF5F42; color: #000; font-weight: 800; font-size: 12px; padding: 6px 12px; border-radius: 999px; transition: background .2s; }
+.kphone:hover .open { background: #fff; }
+@media (max-width: 760px) { .kphone { width: min(300px, 100%); } .kphone .kboard { --kw: 34px; } .kphone .kboard .kc + .kc { margin-top: -36px; } }
+
+/* v7: suit badges + browser window */
+.gf1 .bdg { position: relative; width: min(400px, 90%); aspect-ratio: 1; margin: 0 auto; }
+.gf1 .bdg .scr { position: absolute; inset: 0; opacity: 0; transform: scale(.96); transition: opacity .45s, transform .6s cubic-bezier(.2,.8,.2,1); background: none !important; padding: 0; display: block; }
+.gf1 .bdg .scr.on { opacity: 1; transform: none; }
+.gf1 .bdg svg { width: 100%; height: 100%; display: block; }
+
+@keyframes bfloat { 50% { transform: translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { .gf1 .bdg svg { animation: none; } .gf1 .bdg .scr { transition: opacity .3s; transform: none; } }
+.kwin { display: block; text-decoration: none; background: #1E1D4F; border-radius: 12px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.45); transition: transform .25s, box-shadow .25s; }
+.kwin:hover { transform: translateY(-6px); box-shadow: 0 40px 70px rgba(0,0,0,.55); }
+.kwin:focus-visible { outline: 3px solid #FF5F42; outline-offset: 4px; }
+.kwin .kbar { display: flex; align-items: center; gap: 14px; padding: 12px 16px; }
+.kwin .dots { display: flex; gap: 6px; } .kwin .dots i { width: 11px; height: 11px; border-radius: 50%; background: rgba(255,255,255,.22); }
+.kwin .url { flex: 1; min-width: 0; background: #0A092B; color: #B7B7B7; font-size: 13px; padding: 7px 14px; border-radius: 999px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kwin .url::before { content: "🔒 "; font-size: 11px; }
+.kwin .open { display: inline-flex; align-items: center; gap: 8px; background: #FF5F42; color: #000; font-weight: 800; font-size: 13px; padding: 7px 14px; border-radius: 999px; transition: background .2s; }
+.kwin:hover .open { background: #fff; }
+.kwin .kboard { border-radius: 0; }
+.gf1 .fr .fi { display: none; }
+@media (max-width: 760px) { .gf1 .ph-wrap { display: none; } .gf1 .fr.on .fi { display: block; width: 150px; margin: 14px 0 4px -8px; } .gf1 .fr .fi svg { width: 100%; height: auto; display: block; } .kwin .dots { display: none; } .kwin .kbar { gap: 10px; padding: 10px; } .kwin .kboard { --kw: calc((100vw - 32px - 36px - 24px) / 7); } }
+
+/* ===== v6: dark page, dark-green title, real play entry ===== */
+.c1 .hero.gh { background: #0A092B; }
+.gh .gstage { display: flex; align-items: center; justify-content: center; }
+.gh .ghc { width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: clamp(18px, 3vh, 34px); padding-block: 24px 48px; }
+.gh .gbig { position: static; inset: auto; flex: none; min-height: 0; display: block; margin: 0; font-weight: 400; color: #3E7BFF; }
+.gh .gbig span { position: static; transform: none; display: inline-block; }
+.gh .gsubt { display: flex; flex-direction: column; align-items: center; gap: 14px; max-width: 620px; }
+.gh .gsubt .dl { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #3E7BFF; }
+.gh .gsubt p { margin: 0; color: rgba(255,255,255,.82); font-size: clamp(16px, 1.3vw, 19px); }
+.gbtns { display: flex; gap: 12px; flex-wrap: wrap; justify-content: inherit; margin-top: 8px; }
+.gh .gbtns { justify-content: center; }
+.gcta { display: inline-flex; align-items: center; justify-content: space-between; gap: 18px; min-width: 170px; padding: 16px 30px; background: #FF5F42; color: #000; font-weight: 800; font-size: 15px; text-decoration: none; transition: background .2s; }
+.gcta i { font-style: normal; transition: transform .2s; }
+.gcta:hover { background: #fff; } .gcta:hover i { transform: translateX(3px); }
+.gsec2 { display: inline-flex; align-items: center; padding: 16px 26px; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; border: 1px solid rgba(255,255,255,.35); }
+.gsec2:hover { border-color: #fff; }
+/* dark palette for sections */
+.gp .gstrip { background: #000; }
+.gp .gfeat.gf1 { background: #000; color: #fff; }
+.gp .gf1 .eyebrow { color: #3E7BFF; }
+.gp .gf1 .gh2 { color: #fff; }
+.gp .gf1 .fr { color: #fff; border-color: rgba(255,255,255,.15); }
+.gp .gf1 .fr:last-child { border-bottom-color: rgba(255,255,255,.15); }
+.gp .gf1 .fr .n { color: #3E7BFF; }
+.gp .gf1 .fr p { color: #B7B7B7; }
+.gp .gf1 .fr::after { background: #3E7BFF; }
+.gp .gf1 .phone { border-color: #1E1D4F; background: #1E1D4F; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+.gp .gf1 .scr { background: #15143F; }
+.gp .gcash { background: #0A092B; color: #fff; }
+.gp .gcash .eyebrow { color: #3E7BFF; }
+.gp .gcash p { color: #B7B7B7; }
+.gp .gcash .grid > div + div { border-left-color: rgba(255,255,255,.14); border-top-color: rgba(255,255,255,.14); }
+.gp .gcash .pay span { border-color: rgba(255,255,255,.5); }
+.gp .gget { background: #000; color: #fff; }
+.gp .gget .eyebrow { color: #3E7BFF; }
+.gp .gget .st { border-color: rgba(255,255,255,.14) !important; }
+.gp .gget .st .n { color: #3E7BFF; }
+.gp .gget .st p, .gp .gget .meta, .gp .gget .qrb small { color: #B7B7B7; }
+.gp .gget .meta b, .gp .gget .meta a { color: #fff; border-color: rgba(255,255,255,.3); }
+.gp .gget .qr { background: #fff; } .gp .gget .qr i { background: #0A092B; }
+.gsub { background: #000; color: #fff; box-shadow: 0 1px 0 rgba(255,255,255,.1); }
+.gsub .nm i { background: #3E7BFF; }
+.gsub a.l { color: #fff; }
+.gsub a.l:hover, .gsub a.l.on { border-color: #3E7BFF; }
+.gsub .go { background: #FF5F42; color: #000; } .gsub .go:hover { background: #fff; }
+/* play entry */
+.gplay { background: #0A092B; color: #fff; }
+.gplay .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 120px); align-items: center; }
+.gplay .eyebrow { color: #3E7BFF; }
+.gplay .glede { color: #B7B7B7; }
+.gplay .via { display: block; margin-top: 12px; color: #B7B7B7; font-size: 12px; }
+.kboard { position: relative; display: block; background: #3E7BFF; padding: clamp(18px, 2.4vw, 36px); text-decoration: none; --kw: clamp(36px, 4.4vw, 76px); overflow: hidden; }
+.kboard .kfnd { display: grid; grid-template-columns: repeat(7, var(--kw)); justify-content: space-between; margin-bottom: clamp(14px, 1.6vw, 24px); }
+.kboard .kfnd i { width: var(--kw); height: calc(var(--kw) * 1.4); border: 2px solid rgba(10,9,43,.35); border-radius: 4px; display: grid; place-items: center; font-style: normal; font-family: var(--display); color: rgba(10,9,43,.35); font-size: calc(var(--kw) * .4); }
+.kboard .kst { grid-column: 6; width: var(--kw); height: calc(var(--kw) * 1.4); border-radius: 4px; background: #FF5F42; box-shadow: inset 0 0 0 4px #FF5F42, inset 0 0 0 6px #0A092B; }
+.kboard .kw, .kboard .kc { width: var(--kw); height: calc(var(--kw) * 1.4); border-radius: 4px; background: #fff; color: #0A092B; font-family: var(--display); font-size: calc(var(--kw) * .34); line-height: 1; padding: 6% 8%; box-shadow: 0 2px 0 rgba(10,9,43,.2); display: block; }
+.kboard .kw { grid-column: 7; }
+.kboard small { display: block; font-family: var(--body); font-size: .8em; }
+.kboard .ktab { display: grid; grid-template-columns: repeat(7, var(--kw)); justify-content: space-between; min-height: calc(var(--kw) * 3.6); }
+.kboard .kcol { display: flex; flex-direction: column; }
+.kboard .kc + .kc { margin-top: calc(var(--kw) * -1.15); }
+.kboard .kc.r { color: #E8302B; }
+.kboard .kc.b { background: #FF5F42; box-shadow: inset 0 0 0 3px #FF5F42, inset 0 0 0 5px #0A092B, 0 2px 0 rgba(10,9,43,.2); }
+.kboard .kplay { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; background: rgba(10,9,43,.35); color: #fff; font-weight: 800; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; transition: background .25s; }
+.kboard .kplay b { width: clamp(72px, 7vw, 108px); aspect-ratio: 1; border-radius: 50%; background: #FF5F42; color: #0A092B; display: grid; place-items: center; font-size: clamp(26px, 2.6vw, 38px); padding-left: 6px; transition: transform .25s; }
+.kboard:hover .kplay { background: rgba(10,9,43,.15); }
+.kboard:hover .kplay b { transform: scale(1.08); }
+@media (max-width: 760px) {
+  .gh .ghc { padding-block: 12px 36px; }
+  .gplay .grid { grid-template-columns: 1fr; }
+  .kboard { --kw: calc((100vw - 32px - 36px - 24px) / 7); }
+}
+
+/* ===== v11: type + spacing scale (8pt grid) =====
+   H2 48→96 · H3 30→44 · lead 18→22 · body 16→18 · meta 14 · buttons 16 / 56px tall
+   section padding 80→152 (mobile 72) · eyebrow→H2 16 · H2→text 24 · text→CTA 32 */
+.gh .gbig { line-height: .86; }
+.hero.gh .gsubt p { font-size: clamp(18px, 1.45vw, 22px); line-height: 1.5; max-width: 34em; }
+.gp .gsec, .gp .gfeat.gf1 { padding-block: clamp(80px, 9.5vw, 152px); }
+.gp .gstrip { padding-block: clamp(32px, 3.5vw, 56px); }
+.gp .eyebrow, .hero.gh .gsubt .dl { font-size: 15px; line-height: 1.4; font-weight: 600; margin: 0 0 16px; }
+.gp .gh2, .gp .gf1 .gh2 { font-size: clamp(48px, 5.6vw, 96px) !important; line-height: .9 !important; margin: 0 0 24px !important; }
+.gp .gsec h3, .gp .gf1 .fr h3, .gp .gget .st h3 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 2.6vw, 44px); line-height: .95; letter-spacing: .01em; }
+.gp .gmore a h3 { font-size: clamp(44px, 4.4vw, 72px); line-height: .9; }
+.gp .gsec p, .gp .gf1 .fr p, .gp .glede { font-size: clamp(16px, 1.2vw, 18px); line-height: 1.55; max-width: 60ch; }
+.gp .glede { font-size: clamp(18px, 1.45vw, 22px); line-height: 1.5; margin: 0 0 32px; max-width: 34em; }
+.gp .gcash h3 { margin: 0 0 16px; }
+.gp .gf1 .fr { padding: 24px 0 22px; }
+.gp .gf1 .fr.on p { max-height: 120px; margin-top: 12px; }
+.gp .gf1 .rowsf { margin-top: 40px; }
+.gp .gget .st { padding-block: 24px; }
+.gp .gget .st p { margin-top: 8px; }
+.gp .gstrip h2 { font-size: clamp(24px, 2.2vw, 36px); }
+.gp .gstrip b { font-size: clamp(48px, 4.6vw, 80px); }
+.gp .gstrip span { font-size: 15px; }
+.gcta, .gsec2, .gp .dlone { min-height: 56px; font-size: 16px; padding-block: 0; padding-inline: 28px; align-items: center; }
+.gp .via, .gp small, .gp .gget .meta, .gp .gcash .pay span { font-size: 14px; }
+.gp .gget .meta { line-height: 1.6; }
+.gp .gmore a .dl { font-size: 15px; }
+.gp .gmore a p { margin-top: 16px; }
+@media (max-width: 760px) {
+  .gp .gsec, .gp .gfeat.gf1 { padding-block: 72px; }
+  .gp .gh2, .gp .gf1 .gh2 { margin-bottom: 20px !important; }
+  .gp .gf1 .rowsf { margin-top: 28px; }
+  .gp .gf1 .fr { padding: 20px 0 18px; }
+  .gcta, .gsec2 { min-height: 52px; width: 100%; justify-content: center; gap: 12px; }
+  .hero.gh .gbtns { width: 100%; flex-direction: column; }
+}
+
+.nv .dd { border-top-color: #3E7BFF; }
+/* bubble */
+.gstrip.b2 .inner { grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 1fr)); }
+.gmore a.sol { background: #12A06E; color: #0A092B; }
+.bbp .kscr { background: #3E7BFF; }
+.bbp .bbw { position: relative; flex: 1; display: flex; flex-direction: column; padding: 14px 10px 18px; }
+.bbp .bgrid { display: flex; flex-direction: column; gap: 2px; }
+.bbp .br { display: flex; gap: 3px; }
+.bbp .br.off { padding-left: 17px; }
+.bbp .br i, .bbp .shoot i { width: 31px; height: 31px; border-radius: 50%; display: block; box-shadow: inset -4px -5px 0 rgba(10,9,43,.18), inset 4px 4px 0 rgba(255,255,255,.35); }
+.bbp .aim { position: absolute; left: 50%; bottom: 66px; width: 0; height: 46%; border-left: 3px dotted rgba(255,255,255,.7); transform-origin: bottom; transform: rotate(-18deg); }
+.bbp .shoot { margin-top: auto; display: flex; justify-content: center; align-items: flex-end; gap: 18px; position: relative; }
+.bbp .shoot .cur { width: 40px; height: 40px; }
+.bbp .shoot .nx { width: 26px; height: 26px; opacity: .9; }
+@media (max-width: 760px) { .bbp .br i { width: 27px; height: 27px; } .bbp .br.off { padding-left: 15px; } }
+
+/* ===== hero 3D object ===== */
+.gh .gbig > span:first-child { position: relative; }
+.gh .gbig .g3d, .gh .gbig .g3d span { display: block; white-space: normal; line-height: 1; letter-spacing: 0; text-align: left; }
+.gh .gbig .g3d { font-size: 16px; }
+.gh .gbig .g3d { --s: clamp(150px, 17vw, 270px); --rx: 0deg; --ry: 0deg; position: absolute; left: 50%; top: 50%; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); perspective: 900px; z-index: 5; pointer-events: auto; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; opacity: 0; transition: opacity .6s .2s; }
+.gh .gbig .g3d.on { opacity: 1; }
+.gh .gbig .g3d.drag { cursor: grabbing; }
+.gh .gbig .g3d .tilt { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.gh .gbig .g3d .bob { position: absolute; inset: 0; transform-style: preserve-3d; animation: g3bob 5s ease-in-out infinite; }
+.gh .gbig .g3d .shd { position: absolute; left: 18%; right: 18%; bottom: -16%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.55), transparent); animation: g3shd 5s ease-in-out infinite; }
+@keyframes g3bob { 0%, 100% { transform: translateY(-4%); } 50% { transform: translateY(4%); } }
+@keyframes g3shd { 0%, 100% { transform: scale(.8); opacity: .6; } 50% { transform: scale(1); opacity: .9; } }
+@keyframes g3spin { from { transform: rotateY(0deg); } to { transform: rotateY(360deg); } }
+@keyframes g3unspin { from { transform: rotateY(0deg); } to { transform: rotateY(-360deg); } }
+
+/* card (Solitaire) */
+.gh .gbig .g3d.card .spin { position: absolute; left: 15%; top: 0; width: 70%; height: 100%; transform-style: preserve-3d; }
+.gh .gbig .g3d.card .face { position: absolute; inset: 0; border-radius: calc(var(--s) * .06); backface-visibility: hidden; -webkit-backface-visibility: hidden; background: #fff; box-shadow: inset 0 0 0 1px rgba(10,9,43,.08); overflow: hidden; }
+.gh .gbig .g3d.card .face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(125deg, rgba(255,255,255,.45) 0%, rgba(255,255,255,0) 38%, rgba(10,9,43,0) 70%, rgba(10,9,43,.12) 100%); }
+.gh .gbig .g3d.card .back { transform: rotateY(180deg); }
+.gh .gbig .g3d.card .back i { position: absolute; inset: 6%; border-radius: calc(var(--s) * .04); background: repeating-linear-gradient(45deg, #FF5F42 0 calc(var(--s) * .035), #ff8b75 calc(var(--s) * .035) calc(var(--s) * .05)); }
+.gh .gbig .g3d.card .back b { position: absolute; left: 50%; top: 50%; width: 34%; aspect-ratio: 1; transform: translate(-50%, -50%); color: #fff; }
+.gh .gbig .g3d.card .back b svg { width: 100%; height: 100%; display: block; }
+.gh .gbig .g3d.card .front span { position: absolute; font-family: "Papaya Font", sans-serif; font-weight: 700; color: #E8302B; line-height: 1; }
+.gh .gbig .g3d.card .front .r1 { left: 9%; top: 6%; font-size: calc(var(--s) * .16); text-align: center; }
+.gh .gbig .g3d.card .front .r2 { right: 9%; bottom: 6%; font-size: calc(var(--s) * .16); transform: rotate(180deg); text-align: center; }
+.gh .gbig .g3d.card .front .r1 small, .gh .gbig .g3d.card .front .r2 small { display: block; font-size: .7em; }
+.gh .gbig .g3d.card .front .h { left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: calc(var(--s) * .42); font-family: system-ui, sans-serif; }
+
+/* ball (Bingo) */
+.gh .gbig .g3d.ball .sph { position: absolute; inset: 4%; border-radius: 50%; background: radial-gradient(circle at 34% 28%, #ffa18d 0%, #FF5F42 40%, #c2381f 78%, #7a1e0e 100%); }
+.gh .gbig .g3d.ball .spin { position: absolute; inset: 4%; transform-style: preserve-3d; }
+.gh .gbig .g3d.ball .lab { position: absolute; left: 50%; top: 50%; width: 52%; height: 52%; margin: -26% 0 0 -26%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff 0%, #f1f0f7 60%, #c9c8da 100%); display: grid; place-items: center; font-family: BigNoodleTitling, sans-serif; font-size: calc(var(--s) * .2); color: #0A092B; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.gh .gbig .g3d.ball .lab.a { transform: translateZ(calc(var(--s) * .37)); }
+.gh .gbig .g3d.ball .lab.b { transform: rotateY(180deg) translateZ(calc(var(--s) * .37)); }
+.gh .gbig .g3d.ball .shade { position: absolute; inset: 4%; border-radius: 50%; transform: translateZ(calc(var(--s) * .5)); background: radial-gradient(circle at 34% 28%, rgba(255,255,255,.38) 0%, rgba(255,255,255,0) 22%, rgba(0,0,0,0) 55%, rgba(60,10,0,.45) 100%); }
+
+/* bubbles (Bubble) */
+.gh .gbig .g3d.g3bub .spin { position: absolute; inset: 0; transform-style: preserve-3d; }
+.gh .gbig .g3d.g3bub .bb { position: absolute; left: 50%; top: 50%; border-radius: 50%; transform-style: preserve-3d; }
+.gh .gbig .g3d.g3bub .bb i { position: absolute; inset: 0; border-radius: 50%; }
+.gh .gbig .g3d.g3bub .b1 { width: 64%; height: 64%; margin: -32% 0 0 -32%; transform: translateZ(calc(var(--s) * .16)) translateY(-6%); }
+.gh .gbig .g3d.g3bub .b2 { width: 46%; height: 46%; margin: -23% 0 0 -23%; transform: rotateY(120deg) translateZ(calc(var(--s) * .3)) translateY(18%); }
+.gh .gbig .g3d.g3bub .b3 { width: 40%; height: 40%; margin: -20% 0 0 -20%; transform: rotateY(240deg) translateZ(calc(var(--s) * .3)) translateY(-22%); }
+.gh .gbig .g3d.g3bub .b1 i { background: radial-gradient(circle at 34% 28%, #ffa18d 0%, #FF5F42 42%, #b8321b 85%, #7a1e0e 100%); }
+.gh .gbig .g3d.g3bub .b2 i { background: radial-gradient(circle at 34% 28%, #a8f7e1 0%, #19D3A2 45%, #0b7c5e 100%); }
+.gh .gbig .g3d.g3bub .b3 i { background: radial-gradient(circle at 34% 28%, #fff4c2 0%, #FFD23F 45%, #b48b0c 100%); }
+.gh .gbig .g3d.g3bub .bb i::after { content: ""; position: absolute; left: 18%; top: 12%; width: 34%; height: 18%; border-radius: 50%; background: rgba(255,255,255,.45); transform: rotate(-30deg); }
+@keyframes g3unspin1 { from { transform: rotateY(0deg); } to { transform: rotateY(-360deg); } }
+@keyframes g3unspin2 { from { transform: rotateY(-120deg); } to { transform: rotateY(-480deg); } }
+@keyframes g3unspin3 { from { transform: rotateY(-240deg); } to { transform: rotateY(-600deg); } }
+
+@media (max-width: 760px) { .gh .gbig .g3d { --s: clamp(120px, 34vw, 170px); } }
+@media (prefers-reduced-motion: reduce) { .gh .gbig .g3d .bob, .gh .gbig .g3d .shd { animation: none; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -484,16 +1034,8 @@ footer.fx .flogo { font-size: 30px; }
 
 
 
-<main class="opt c1" id="option-1">
-  <header class="hero" id="hero-1">
-    <video class="hv" data-hv muted loop playsinline autoplay preload="auto" aria-hidden="true"></video><div class="hshade" aria-hidden="true"></div>
-    <div class="gutter" style="flex:1;display:flex"><div class="inner">
-      <nav class="nv" aria-label="Main"><a class="logo" href="#" aria-label="Papaya home"><svg class="pmark" viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="pm"><rect width="100" height="100" fill="#fff"/><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/></mask></defs><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#pm)"/></svg><span>PAPAYA</span></a><div class="lks"><a class="l" href="#">Home</a><div class="has"><button class="l" type="button" aria-haspopup="true">Play<span class="car"></span></button><div class="dd"><a class="g" href="solitaire-cash.html" style="--gc:#12A06E"><span><strong>Solitaire Cash</strong><small>40 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bingo-cash.html" style="--gc:#FF5F42"><span><strong>Bingo Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bubble-cash.html" style="--gc:#3E7BFF"><span><strong>Bubble Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a></div></div><a class="l" href="#">Careers</a><a class="l" href="#">Blog</a><a class="ct" href="#">Contact</a></div><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button><div class="mm"><a href="#">Home</a><div class="mmg"><a class="g" href="solitaire-cash.html" style="--gc:#12A06E"><span><strong>Solitaire Cash</strong><small>40 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bingo-cash.html" style="--gc:#FF5F42"><span><strong>Bingo Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bubble-cash.html" style="--gc:#3E7BFF"><span><strong>Bubble Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a></div><a href="#">Careers</a><a href="#">Blog</a><a href="#">Contact</a></div></nav>
-      <div class="copy"><h1 class="display">Welcome back<br>to <em>play</em>.</h1><p class="lede">Making social tournaments an exciting part of everyday life.</p><div class="stores" data-stores></div>
-        <div class="stats"><div><b>40M+</b>Solitaire</div><div><b>20M+</b>Bingo</div><div><b>20M+</b>Bubble</div></div>
-      </div>
-    </div></div>
-  </header>
+<main class="opt c1 gp" id="option-1">
+  <header class="hero gh" id="hero-1"><div class="gutter"><div class="inner"><nav class="nv" aria-label="Main"><a class="logo" href="index.html" aria-label="Papaya home"><svg class="pmark" viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="pm"><rect width="100" height="100" fill="#fff"/><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/></mask></defs><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#pm)"/></svg><span>PAPAYA</span></a><div class="lks"><a class="l" href="index.html">Home</a><div class="has"><button class="l" type="button" aria-haspopup="true">Play<span class="car"></span></button><div class="dd"><a class="g" href="solitaire-cash.html" style="--gc:#12A06E"><span><strong>Solitaire Cash</strong><small>40 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bingo-cash.html" style="--gc:#FF5F42"><span><strong>Bingo Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bubble-cash.html" style="--gc:#3E7BFF"><span><strong>Bubble Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a></div></div><a class="l" href="#">Careers</a><a class="l" href="#">Blog</a><a class="ct" href="#">Contact</a></div><button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button><div class="mm"><a href="index.html">Home</a><div class="mmg"><a class="g" href="solitaire-cash.html" style="--gc:#12A06E"><span><strong>Solitaire Cash</strong><small>40 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bingo-cash.html" style="--gc:#FF5F42"><span><strong>Bingo Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a><a class="g" href="bubble-cash.html" style="--gc:#3E7BFF"><span><strong>Bubble Cash</strong><small>20 Million+ downloads</small></span><i aria-hidden="true">→</i></a></div><a href="#">Careers</a><a href="#">Blog</a><a href="#">Contact</a></div></nav></div></div><div class="gstage"><div class="ghc gutter"><h1 class="gbig"><span>BUBBLE<i class="w"> </i>CASH<span class="g3d g3bub" aria-hidden="true"><span class="shd"></span><span class="tilt"><span class="bob"><span class="spin"><span class="bb b1"><i></i></span><span class="bb b2"><i></i></span><span class="bb b3"><i></i></span></span></span></span></span></span></h1><div class="gsubt"><span class="dl">20 Million+ downloads</span><p>Retro fun meets real rewards. Get popping, compete in tournaments and be the star who picks up the prizes.</p><div class="gbtns"><a class="gcta" href="#get">Get the app<i aria-hidden="true">→</i></a></div></div></div></div></header>
   <div data-rest></div>
 </main>
 
@@ -516,7 +1058,7 @@ footer.fx .flogo { font-size: 30px; }
   function bingo() { var out = "", nums = [7, 22, 41, 55, 68, 3, 17, 34, 49, 61, 12, 26, 0, 52, 74, 9, 29, 38, 47, 66, 5, 19, 33, 58, 70]; nums.forEach(function (n, i) { out += '<div class="' + ([0, 7, 12, 13, 18, 24].indexOf(i) >= 0 ? "m" : "") + '">' + (n || "★") + '</div>'; }); return out; }
   function bubs() { var col = ["#FF5F42", "#FFD23F", "#fff", "#2F6BFF", "#8A4DFF"], out = ""; for (var i = 0; i < 30; i++) out += '<i style="background:' + col[(i * 7 + (i >> 2)) % 5] + '"></i>'; return out; }
   function pickHtml() {
-    var G = [["Solitaire Cash", "40 Million+ downloads", "A classic we can all master. But with an exciting twist. Take on other players for real money prizes - and win if you've got the skills.", '<div class="bar"><span>Solitaire Cash</span><span>Round 3</span></div><div class="felt">' + felt() + '</div>', "#12A06E", 17.5], ["Bingo Cash", "20 Million+ downloads", "Where a true classic and real cash prizes meet. Jump into a world of brain-teasing fun, and leave with your heart filled with nostalgia and pockets filled with rewards.", '<div class="bar"><span>Bingo Cash</span><span>Live</span></div><div class="ball">B7</div><div class="bgrid">' + bingo() + '</div>', "#FF5F42", 25], ["Bubble Cash", "20 Million+ downloads", "Retro fun meets real rewards. Get popping, compete in tournaments and be the star who picks up the prizes.", '<div class="bar"><span>Bubble Cash</span><span>Tournament</span></div><div class="bub">' + bubs() + '</div>', "#3E7BFF", 23]];
+    var G = [["Solitaire Cash", "40 Million+ downloads", "A classic we can all master. But with an exciting twist. Take on other players for real money prizes - and win if you've got the skills.", '<div class="bar"><span>Solitaire Cash</span><span>Round 3</span></div><div class="felt">' + felt() + '</div>', "#3E7BFF", 17.5], ["Bingo Cash", "20 Million+ downloads", "Where a true classic and real cash prizes meet. Jump into a world of brain-teasing fun, and leave with your heart filled with nostalgia and pockets filled with rewards.", '<div class="bar"><span>Bingo Cash</span><span>Live</span></div><div class="ball">B7</div><div class="bgrid">' + bingo() + '</div>', "#FF5F42", 25], ["Bubble Cash", "20 Million+ downloads", "Retro fun meets real rewards. Get popping, compete in tournaments and be the star who picks up the prizes.", '<div class="bar"><span>Bubble Cash</span><span>Tournament</span></div><div class="bub">' + bubs() + '</div>', "#3E7BFF", 23]];
     return '<section class="pick" data-pick aria-label="Pick your game"><div class="pick-stick">' +
       G.map(function (g, i) { return '<div class="pbg' + (i === 0 ? ' on' : '') + '"></div>'; }).join("") +
       G.map(function (g, i) { return '<div class="pbig' + (i === 0 ? ' on' : '') + '" aria-hidden="true"' + '><span>' + g[0].toUpperCase().split(" ").join('<i class="w"> </i>') + '</span></div>'; }).join("") +
@@ -680,7 +1222,7 @@ footer.fx .flogo { font-size: 30px; }
     if (window.IntersectionObserver) new IntersectionObserver(function (en) { en[0].isIntersecting ? start() : stop(); }).observe(root); else start();
   }
   function initPick(sec) {
-    var L = function (s) { return sec.querySelectorAll(s); }, bgs = L(".pbg"), bigs = L(".pbig"), scenes = L(".pscene"), caps = L(".pc"), cur = sec.querySelector("[data-cur]"), bar = sec.querySelector(".pbar i"), n = bigs.length, active = -1, tints = ["#12A06E", "#FF5F42", "#FFFFFF"];
+    var L = function (s) { return sec.querySelectorAll(s); }, bgs = L(".pbg"), bigs = L(".pbig"), scenes = L(".pscene"), caps = L(".pc"), cur = sec.querySelector("[data-cur]"), bar = sec.querySelector(".pbar i"), n = bigs.length, active = -1, tints = ["#3E7BFF", "#FF5F42", "#FFFFFF"];
     function fit() { if (sec.offsetParent === null) return; bigs.forEach(function (b) { var sp = b.firstElementChild, W = sec.clientWidth, H = b.clientHeight; sp.style.transform = "translate(-50%,-50%)"; var mob = window.innerWidth <= 760, two = mob && sp.querySelector(".w"), fsH = Math.max(40, H * (mob ? 0.36 : 0.86) / (two ? 1.6 : 0.8)); sp.style.fontSize = fsH.toFixed(1) + "px"; var w1 = sp.getBoundingClientRect().width || 1, sx = W * (mob ? 0.7 : 0.98) / w1, fs = fsH; if (sx < .6) { fs = fsH * sx / .6; sx = .6; } sx = Math.min(mob ? 1.15 : 1.7, sx); sp.style.fontSize = fs.toFixed(1) + "px"; sp.style.transform = "translate(-50%,-50%) scale(" + sx.toFixed(3) + ", 1)"; }); }
     function mark(list, i, base) { for (var k = 0; k < list.length; k++) list[k].className = base + (k === i ? " on" : k < i ? " past" : ""); }
     function update() {
@@ -705,9 +1247,9 @@ footer.fx .flogo { font-size: 30px; }
     return (cn === 3 ? gamesGrid(cn) : pickHtml()) +
     '<section class="why" aria-label="Why Papaya"><div class="l"><div class="eyebrow">Why Papaya</div><h2 class="display">We believe<br>in the power<br>of play</h2></div><div class="r"><div class="it"><span class="n">01</span><div><h3>Exciting tournaments</h3><p>Play new and diverse tournaments every day with the opportunity to win cash prizes.</p></div></div><div class="it"><span class="n">02</span><div><h3>Play together</h3><p>Team up with friends to enjoy the game and celebrate every win.</p></div></div><div class="it"><span class="n">03</span><div><h3>Win collections</h3><p>Collect cards to win prizes. Complete sets by playing tournaments and trading with friends.</p></div></div></div></section>' +
     '<section class="wsc wa gutter"><div class="wbg" aria-hidden="true">MIAMI 2026</div><div class="inner wcol"><div class="tstage"><div class="trophy" data-trophy aria-label="Rotating 3D World Solitaire Championship trophy"></div></div><div class="eyebrow">Miami · February 2026</div><h2 class="display">The World Solitaire Championship</h2><p class="t">Hundreds of thousands of players battled through to the top 400, who took center stage in Miami for the title of first-ever World Solitaire Champion.</p><div class="wnums"><div><b>400</b><span>Finalists</span></div><div><b>$300K</b><span>Prize pool</span></div><div><b>1</b><span>Champion</span></div></div><a class="wcta" href="#">See the story <span aria-hidden="true">→</span></a></div></section>' +
-    '<footer class="fx"><div class="l"><svg class="bigstar" viewBox="8 8 84 84" aria-hidden="true"><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg><a class="flogo" href="#" aria-label="Papaya home"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="pmf"><rect width="100" height="100" fill="#fff"/><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/></mask></defs><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#pmf)"/></svg><span>PAPAYA</span></a><div class="tag">Play on.</div><div class="stores">' + stores + '</div></div><div class="r"><nav class="cols" aria-label="Footer"><div><h4>Play</h4><a href="solitaire-cash.html">Solitaire Cash</a><a href="bingo-cash.html">Bingo Cash</a><a href="bubble-cash.html">Bubble Cash</a></div><div><h4>Company</h4><a href="#">Careers</a><a href="#">Blog</a><a href="#">Contact</a></div><div><h4>Help</h4><a href="#">Help Center</a><a href="#">support@papaya.com</a></div><div><h4>Legal</h4><a href="#">Terms of Use</a><a href="#">Privacy Policy</a><a href="#">Cookie Notice</a><a href="#">Promotion Rules</a><a href="#">Responsible Play Policy</a><a href="#">Your Privacy Choices</a></div></nav><div class="bot"><div class="soc"><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">TikTok</a><a href="#">LinkedIn</a></div><p class="leg">© 2026 Papaya</p></div></div></footer>';
+    '<footer class="fx"><div class="l"><svg class="bigstar" viewBox="8 8 84 84" aria-hidden="true"><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg><a class="flogo" href="index.html" aria-label="Papaya home"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="pmf"><rect width="100" height="100" fill="#fff"/><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/></mask></defs><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#pmf)"/></svg><span>PAPAYA</span></a><div class="tag">Play on.</div><div class="stores">' + stores + '</div></div><div class="r"><nav class="cols" aria-label="Footer"><div><h4>Play</h4><a href="solitaire-cash.html">Solitaire Cash</a><a href="bingo-cash.html">Bingo Cash</a><a href="bubble-cash.html">Bubble Cash</a></div><div><h4>Company</h4><a href="#">Careers</a><a href="#">Blog</a><a href="#">Contact</a></div><div><h4>Help</h4><a href="#">Help Center</a><a href="#">support@papaya.com</a></div><div><h4>Legal</h4><a href="#">Terms of Use</a><a href="#">Privacy Policy</a><a href="#">Cookie Notice</a><a href="#">Promotion Rules</a><a href="#">Responsible Play Policy</a><a href="#">Your Privacy Choices</a></div></nav><div class="bot"><div class="soc"><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">TikTok</a><a href="#">LinkedIn</a></div><p class="leg">© 2026 Papaya</p></div></div></footer>';
   }
-  document.querySelector("#option-1 [data-rest]").innerHTML = rest(1);
+  document.querySelector("#option-1 [data-rest]").innerHTML = '<section class="gstrip b2 gutter" aria-label="By the numbers"><div class="inner"><h2>Leading bubble game in the world</h2><div class="s"><b>16M+</b><span>Downloads worldwide</span></div><div class="s"><b>236K</b><span>Tournaments in a single day</span></div></div></section><section class="gplay gsec gutter" id="play" aria-label="Play on your phone"><div class="inner grid"><div><div class="eyebrow">Made for your phone</div><h2 class="gh2">Aim, pop,<br>win real cash.</h2><p class="glede">Bubble Cash lives on your phone. Scan the code or tap below to install it, then jump into your first tournament.</p><div class="gbtns"><a class="gcta" href="https://bubblecash.onelink.me/76xI/a4uazsda" target="_blank" rel="noopener">Get the app<i aria-hidden="true">→</i></a></div><small class="via">iPhone and Android</small></div><a class="kphone bbp" href="https://bubblecash.onelink.me/76xI/a4uazsda" target="_blank" rel="noopener" aria-label="Open Bubble Cash"><span class="kscr"><span class="ksb"><b>9:41</b><i></i></span><span class="khud"><span>Score <b>12,600</b></span><span>Shots <b>18</b></span></span><span class="bbw"><span class="bgrid"><span class="br"><i style="background:#FF5F42"></i><i style="background:#FF5F42"></i><i style="background:#FFFFFF"></i><i style="background:#FFFFFF"></i><i style="background:#9DBDFF"></i><i style="background:#9DBDFF"></i><i style="background:#0A092B"></i><i style="background:#0A092B"></i></span><span class="br off"><i style="background:#FF5F42"></i><i style="background:#9DBDFF"></i><i style="background:#FFFFFF"></i><i style="background:#FFFFFF"></i><i style="background:#9DBDFF"></i><i style="background:#0A092B"></i><i style="background:#0A092B"></i><i style="background:#FF5F42"></i></span><span class="br"><i style="background:#9DBDFF"></i><i style="background:#9DBDFF"></i><i style="background:#FF5F42"></i><i style="background:#0A092B"></i><i style="background:#0A092B"></i><i style="background:#FFFFFF"></i><i style="background:#FFFFFF"></i><i style="background:#FF5F42"></i></span><span class="br off"><i style="background:#9DBDFF"></i><i style="background:#FF5F42"></i><i style="background:#0A092B"></i><i style="background:#0A092B"></i><i style="background:#FFFFFF"></i><i style="background:#FFFFFF"></i><i style="background:#FF5F42"></i><i style="background:#FF5F42"></i></span><span class="br"><i style="background:#FFFFFF"></i><i style="background:#FFFFFF"></i><i style="background:#FF5F42"></i><i style="background:#9DBDFF"></i><i style="background:#9DBDFF"></i></span></span><span class="aim"></span><span class="shoot"><i class="nx" style="background:#9DBDFF"></i><i class="cur" style="background:#FF5F42"></i></span></span></span></a></div></section><section class="gfeat gf1 gutter" id="features" data-gf1 aria-label="Features"><div class="inner grid2"><div class="ph-wrap"><div class="bdg" aria-hidden="true"><div class="scr on"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="28" y="120" width="44" height="50" fill="#B7B7B7"/><rect x="78" y="92" width="44" height="78" fill="#FFFFFF"/><rect x="128" y="132" width="44" height="38" fill="#B7B7B7"/><text x="100" y="140" text-anchor="middle" font-family="BigNoodleTitling" font-size="40" fill="#0A092B">1</text><g transform="translate(100,62) rotate(8) scale(0.52) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g><rect x="20" y="170" width="160" height="6" fill="#FF5F42"/></svg></div><div class="scr"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="76" cy="112" r="40" fill="#FF5F42"/><circle cx="124" cy="112" r="40" fill="#FFFFFF" fill-opacity=".92"/><circle cx="100" cy="76" r="30" fill="#3E7BFF" fill-opacity=".95"/><g transform="translate(150,46) rotate(-12) scale(0.3) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(44,52) rotate(10) scale(0.18) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/></g></svg></div><div class="scr"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="160" width="200" height="40" fill="#3E7BFF"/><rect x="30" y="100" width="30" height="60" fill="#FFFFFF"/><rect x="64" y="70" width="34" height="90" fill="#FF5F42"/><rect x="102" y="110" width="26" height="50" fill="#B7B7B7"/><rect x="132" y="84" width="38" height="76" fill="#FFFFFF"/><rect x="38" y="112" width="8" height="8" fill="#0A092B"/><rect x="48" y="112" width="8" height="8" fill="#0A092B"/><rect x="38" y="128" width="8" height="8" fill="#0A092B"/><rect x="72" y="84" width="8" height="8" fill="#0A092B"/><rect x="84" y="84" width="8" height="8" fill="#0A092B"/><rect x="72" y="102" width="8" height="8" fill="#0A092B"/><rect x="84" y="102" width="8" height="8" fill="#0A092B"/><rect x="140" y="96" width="8" height="8" fill="#0A092B"/><rect x="154" y="96" width="8" height="8" fill="#0A092B"/><rect x="140" y="114" width="8" height="8" fill="#0A092B"/><rect x="154" y="114" width="8" height="8" fill="#0A092B"/><g transform="translate(160,40) rotate(0) scale(0.4) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g></svg></div><div class="scr"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="40" width="36" height="36" fill="#FFFFFF"/><rect x="82" y="40" width="36" height="36" fill="#FF5F42"/><rect x="124" y="40" width="36" height="36" fill="#3E7BFF"/><rect x="40" y="82" width="36" height="36" fill="#FFFFFF"/><rect x="83" y="83" width="34" height="34" fill="none" stroke="#B7B7B7" stroke-width="2" stroke-dasharray="5 4"/><rect x="124" y="82" width="36" height="36" fill="#FF5F42"/><rect x="40" y="124" width="36" height="36" fill="#FFFFFF"/><rect x="82" y="124" width="36" height="36" fill="#3E7BFF"/><rect x="125" y="125" width="34" height="34" fill="none" stroke="#B7B7B7" stroke-width="2" stroke-dasharray="5 4"/><g transform="translate(150,150) rotate(14) scale(0.44) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g></svg></div></div></div><div><div class="eyebrow">Inside the game</div><h2 class="gh2" style="font-family:var(--display);font-weight:400;font-size:clamp(56px,7vw,120px);line-height:.9;margin:12px 0 0">More than bubbles</h2><div class="rowsf"><button type="button" class="fr on"><span class="n">01</span><span><h3>Exciting tournaments</h3><p>Play new and diverse tournaments every day with the opportunity to win cash prizes.</p><span class="fi" aria-hidden="true"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="28" y="120" width="44" height="50" fill="#B7B7B7"/><rect x="78" y="92" width="44" height="78" fill="#FFFFFF"/><rect x="128" y="132" width="44" height="38" fill="#B7B7B7"/><text x="100" y="140" text-anchor="middle" font-family="BigNoodleTitling" font-size="40" fill="#0A092B">1</text><g transform="translate(100,62) rotate(8) scale(0.52) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g><rect x="20" y="170" width="160" height="6" fill="#FF5F42"/></svg></span></span></button><button type="button" class="fr"><span class="n">02</span><span><h3>Play together</h3><p>Team up with friends to enjoy the game and celebrate every win.</p><span class="fi" aria-hidden="true"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="76" cy="112" r="40" fill="#FF5F42"/><circle cx="124" cy="112" r="40" fill="#FFFFFF" fill-opacity=".92"/><circle cx="100" cy="76" r="30" fill="#3E7BFF" fill-opacity=".95"/><g transform="translate(150,46) rotate(-12) scale(0.3) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g><g transform="translate(44,52) rotate(10) scale(0.18) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/></g></svg></span></span></button><button type="button" class="fr"><span class="n">03</span><span><h3>Build your own world</h3><p>Enjoy building your own epic towns, conquering big stages, and winning prizes.</p><span class="fi" aria-hidden="true"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="160" width="200" height="40" fill="#3E7BFF"/><rect x="30" y="100" width="30" height="60" fill="#FFFFFF"/><rect x="64" y="70" width="34" height="90" fill="#FF5F42"/><rect x="102" y="110" width="26" height="50" fill="#B7B7B7"/><rect x="132" y="84" width="38" height="76" fill="#FFFFFF"/><rect x="38" y="112" width="8" height="8" fill="#0A092B"/><rect x="48" y="112" width="8" height="8" fill="#0A092B"/><rect x="38" y="128" width="8" height="8" fill="#0A092B"/><rect x="72" y="84" width="8" height="8" fill="#0A092B"/><rect x="84" y="84" width="8" height="8" fill="#0A092B"/><rect x="72" y="102" width="8" height="8" fill="#0A092B"/><rect x="84" y="102" width="8" height="8" fill="#0A092B"/><rect x="140" y="96" width="8" height="8" fill="#0A092B"/><rect x="154" y="96" width="8" height="8" fill="#0A092B"/><rect x="140" y="114" width="8" height="8" fill="#0A092B"/><rect x="154" y="114" width="8" height="8" fill="#0A092B"/><g transform="translate(160,40) rotate(0) scale(0.4) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g></svg></span></span></button><button type="button" class="fr"><span class="n">04</span><span><h3>Win collections</h3><p>Collect cards to win prizes. Complete sets by playing tournaments and trading with friends.</p><span class="fi" aria-hidden="true"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="40" y="40" width="36" height="36" fill="#FFFFFF"/><rect x="82" y="40" width="36" height="36" fill="#FF5F42"/><rect x="124" y="40" width="36" height="36" fill="#3E7BFF"/><rect x="40" y="82" width="36" height="36" fill="#FFFFFF"/><rect x="83" y="83" width="34" height="34" fill="none" stroke="#B7B7B7" stroke-width="2" stroke-dasharray="5 4"/><rect x="124" y="82" width="36" height="36" fill="#FF5F42"/><rect x="40" y="124" width="36" height="36" fill="#FFFFFF"/><rect x="82" y="124" width="36" height="36" fill="#3E7BFF"/><rect x="125" y="125" width="34" height="34" fill="none" stroke="#B7B7B7" stroke-width="2" stroke-dasharray="5 4"/><g transform="translate(150,150) rotate(14) scale(0.44) translate(-50,-50)"><polygon points="10,50 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79,50 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#FF5F42" stroke="#FF5F42" stroke-width="6" stroke-linejoin="round"/></g></svg></span></span></button></div></div></div></section><section class="gcash gsec gutter" id="cash" aria-label="Real money"><div class="inner"><div class="grid"><div><div class="eyebrow">Real prizes</div><h3>Win real money</h3><p>Plan your shots, clear the board with colorful combos and aim for amazing rewards. With boosters, challenges and diverse game modes, turn your bubble-bursting skills into real money.</p></div><div><div class="eyebrow">Fast &amp; secure</div><h3>Easy withdrawals</h3><p>Head to your account, choose a withdrawal method, and your winnings are on their way. We use the latest encryption to keep your information and gameplay secure.</p><div class="pay"><span>PayPal</span><span>Visa</span><span>Mastercard</span><span>Amex</span><span>Apple Pay</span><span>Venmo</span></div></div></div></div></section><section class="gget gsec gutter" id="get" aria-label="Get the game"><div class="inner grid"><div><div class="eyebrow">Get the game</div><h2 class="gh2">Ready to play?</h2><div class="qrb"><div class="qr" aria-label="QR code placeholder"><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i class="o"></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i></i><i class="o"></i><i></i><i></i><i class="o"></i></div><small>Scan with your phone camera. Placeholder QR</small></div><a class="dlone mob" href="#">Let’s play<i aria-hidden="true">→</i></a></div><div><div class="st"><span class="n">01</span><div><h3>Scan the QR code</h3><p>Point your phone camera at the code.</p></div></div><div class="st"><span class="n">02</span><div><h3>Open and install</h3><p>Tap to open the browser, then tap “Install”.</p></div></div><div class="st"><span class="n">03</span><div><h3>Play and win</h3><p>Join your first tournament and happy gaming!</p></div></div><div class="meta"><span><b>Community</b><a href="#">Facebook</a> · <a href="#">Instagram</a> · <a href="#">Card trading</a> · <a href="#">Player group</a></span><span><b>Need help?</b><a href="#">Help Center</a> · support@papaya.com</span></div></div></div></section><section class="gmore gsec gutter" aria-label="More games"><div class="inner"><div class="head"><div class="eyebrow">More from Papaya</div><h2 class="gh2">Pick your next game</h2></div><div class="row"><a class="sol" href="solitaire-cash.html"><div><span class="dl">40 Million+ downloads</span><h3>Solitaire Cash</h3><p>A classic we can all master, with an exciting twist.</p></div><span class="go">Let’s play <span aria-hidden="true">→</span></span></a><a class="bingo" href="bingo-cash.html"><div><span class="dl">20 Million+ downloads</span><h3>Bingo Cash</h3><p>Where a true classic and real cash prizes meet.</p></div><span class="go">Let’s play <span aria-hidden="true">→</span></span></a></div></div></section>' + '<footer class="fx"><div class="l"><svg class="bigstar" viewBox="8 8 84 84" aria-hidden="true"><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/></svg><a class="flogo" href="index.html" aria-label="Papaya home"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="pmf"><rect width="100" height="100" fill="#fff"/><polygon points="10.00,50.00 26.54,32.95 37.64,11.96 58.96,22.42 82.36,26.49 79.00,50.00 82.36,73.51 58.96,77.58 37.64,88.04 26.54,67.05" fill="#000" stroke="#000" stroke-width="6" stroke-linejoin="round"/></mask></defs><circle cx="50" cy="50" r="50" fill="currentColor" mask="url(#pmf)"/></svg><span>PAPAYA</span></a><div class="tag">Play on.</div><div class="stores">' + stores + '</div></div><div class="r"><nav class="cols" aria-label="Footer"><div><h4>Play</h4><a href="solitaire-cash.html">Solitaire Cash</a><a href="bingo-cash.html">Bingo Cash</a><a href="bubble-cash.html">Bubble Cash</a></div><div><h4>Company</h4><a href="#">Careers</a><a href="#">Blog</a><a href="#">Contact</a></div><div><h4>Help</h4><a href="#">Help Center</a><a href="#">support@papaya.com</a></div><div><h4>Legal</h4><a href="#">Terms of Use</a><a href="#">Privacy Policy</a><a href="#">Cookie Notice</a><a href="#">Promotion Rules</a><a href="#">Responsible Play Policy</a><a href="#">Your Privacy Choices</a></div></nav><div class="bot"><div class="soc"><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">TikTok</a><a href="#">LinkedIn</a></div><p class="leg">© 2026 Papaya</p></div></div></footer>';
   document.querySelectorAll("[data-stores]").forEach(function (e) { e.innerHTML = stores; });
   document.addEventListener("click", function (e) { var a = e.target.closest('a[href="#"]'); if (a) e.preventDefault(); });
 
@@ -839,4 +1381,160 @@ document.querySelectorAll(".nv .burger").forEach(function (b) { b.addEventListen
 })();
 (function () { var sec = document.querySelector(".pick"); if (!sec) return; var cap = sec.querySelector(".pcap");
   function m() { if (cap) sec.style.setProperty("--capH", cap.offsetHeight + "px"); } m(); window.addEventListener("resize", m); })();
+
+(function () {
+  var root = document.querySelector("[data-golf]"); if (!root) return;
+  var tabEl = root.querySelector("[data-tab]"), wasteEl = root.querySelector("[data-waste]"), stockBtn = root.querySelector("[data-stock]"), leftEl = root.querySelector("[data-left]"),
+      tEl = root.querySelector("[data-t]"), sEl = root.querySelector("[data-s]"), kEl = root.querySelector("[data-k]"), over = root.querySelector("[data-over]"), hint = root.querySelector("[data-hint]");
+  var RK = ["A","2","3","4","5","6","7","8","9","10","J","Q","K"], SU = [["♥",1],["♠",0],["♦",1],["♣",0]];
+  var stock, waste, score, streak, time, timer = null, started, ended, LIMIT = 45;
+  function card(c) { var d = document.createElement("div"); d.className = "cd" + (SU[c.s][1] ? " r" : ""); d.innerHTML = '<span class="tl">' + RK[c.r] + '<small>' + SU[c.s][0] + '</small></span><span class="mid">' + SU[c.s][0] + '</span>'; d.setAttribute("aria-label", RK[c.r] + " " + SU[c.s][0]); return d; }
+  function fmt(t) { return "0:" + (t < 10 ? "0" : "") + t; }
+  function hud() { tEl.textContent = fmt(time); sEl.textContent = score.toLocaleString("en-US"); kEl.textContent = "x" + streak; kEl.parentNode.classList.toggle("hot", streak >= 3); leftEl.textContent = stock.length; stockBtn.disabled = !stock.length || ended; }
+  function top() { return waste[waste.length - 1]; }
+  function fits(c) { var w = top(); var d = Math.abs(c.r - w.r); return d === 1 || d === 12; }
+  function setWaste(c) { waste.push(c); var d = card(c); d.classList.add("in"); wasteEl.innerHTML = ""; wasteEl.appendChild(d); }
+  function deal() {
+    var deck = []; for (var s2 = 0; s2 < 4; s2++) for (var r = 0; r < 13; r++) deck.push({ r: r, s: s2 });
+    for (var i = deck.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = deck[i]; deck[i] = deck[j]; deck[j] = t; }
+    tabEl.innerHTML = "";
+    for (var c = 0; c < 7; c++) { var col = document.createElement("div"); col.className = "col"; for (var k = 0; k < 3; k++) { var cc = deck.pop(), el = card(cc); el._c = cc; col.appendChild(el); } tabEl.appendChild(col); }
+    stock = deck; waste = []; score = 0; streak = 0; time = LIMIT; started = false; ended = false; clearInterval(timer);
+    setWaste(stock.pop()); over.hidden = true; hint.hidden = false; hud(); mark();
+  }
+  function mark() { tabEl.querySelectorAll(".cd.ok").forEach(function (e) { e.classList.remove("ok"); }); }
+  function start() { if (started) return; started = true; hint.hidden = true; timer = setInterval(function () { time--; hud(); if (time <= 0) finish(false); }, 1000); }
+  function pop(txt, el) { var b = el.getBoundingClientRect(), rb = root.getBoundingClientRect(), p = document.createElement("span"); p.className = "pop"; p.textContent = txt; p.style.left = (b.left - rb.left + b.width / 2 - 20) + "px"; p.style.top = (b.top - rb.top - 10) + "px"; root.appendChild(p); setTimeout(function () { p.remove(); }, 820); }
+  function fly(el, c, done) {
+    var a = el.getBoundingClientRect(), b = wasteEl.getBoundingClientRect(), rb = root.getBoundingClientRect(), f = card(c);
+    f.classList.add("fly"); f.style.left = (a.left - rb.left) + "px"; f.style.top = (a.top - rb.top) + "px"; root.appendChild(f); el.style.visibility = "hidden";
+    requestAnimationFrame(function () { requestAnimationFrame(function () { f.style.left = (b.left - rb.left) + "px"; f.style.top = (b.top - rb.top) + "px"; f.style.transform = "rotate(" + (Math.random() * 10 - 5).toFixed(1) + "deg)"; }); });
+    setTimeout(function () { f.remove(); el.remove(); done(); }, 290);
+  }
+  tabEl.addEventListener("click", function (e) {
+    var el = e.target.closest(".cd"); if (!el || ended || el !== el.parentNode.lastElementChild) return;
+    start();
+    if (!fits(el._c)) { el.classList.remove("no"); void el.offsetWidth; el.classList.add("no"); streak = 0; hud(); return; }
+    streak++; var pts = 100 + (streak - 1) * 50; score += pts; pop("+" + pts, el);
+    var c = el._c; fly(el, c, function () { setWaste(c); hud(); if (!tabEl.querySelector(".cd")) finish(true); else if (!stock.length && !anyMove()) finish(false); });
+  });
+  function anyMove() { var ok = false; tabEl.querySelectorAll(".col").forEach(function (col) { var l = col.lastElementChild; if (l && fits(l._c)) ok = true; }); return ok; }
+  stockBtn.addEventListener("click", function () { if (!stock.length || ended) return; start(); streak = 0; setWaste(stock.pop()); hud(); if (!stock.length && !anyMove()) setTimeout(function () { finish(false); }, 400); });
+  function finish(won) { if (ended) return; ended = true; clearInterval(timer); if (won) score += time * 20; hud(); root.querySelector("[data-otitle]").textContent = won ? "Board cleared!" : (time <= 0 ? "Time’s up" : "No more moves"); root.querySelector("[data-oscore]").textContent = score.toLocaleString("en-US"); over.hidden = false; }
+  root.querySelector("[data-again]").addEventListener("click", deal);
+  deal();
+})();
+(function () {
+  var hero = document.querySelector(".gh"), bar = document.querySelector(".navfix"); if (!hero || !bar) return;
+  var sub = document.createElement("div"); sub.className = "gsub gutter";
+  sub.innerHTML = '<div class="inner"><span class="nm"><i></i>Bubble Cash</span><a class="l" href="#play">On your phone</a><a class="l" href="#features">Features</a><a class="l" href="#cash">Real money</a><a class="l" href="#get">Get the game</a><a class="go" href="https://bubblecash.onelink.me/76xI/a4uazsda" target="_blank" rel="noopener">Get the app <span aria-hidden="true">→</span></a></div>';
+  document.body.appendChild(sub);
+  function upd() { document.documentElement.style.setProperty("--navH", bar.offsetHeight + "px"); sub.classList.toggle("on", hero.getBoundingClientRect().bottom < bar.offsetHeight + 10);
+    var links = sub.querySelectorAll("a.l"), cur = null; links.forEach(function (a) { var t = document.querySelector(a.getAttribute("href")); if (t && t.getBoundingClientRect().top < innerHeight * .4) cur = a; }); links.forEach(function (a) { a.classList.toggle("on", a === cur); }); }
+  sub.addEventListener("click", function (e) { var a = e.target.closest("a[href^='#']"); if (!a || a.getAttribute("href") === "#") return; var t = document.querySelector(a.getAttribute("href")); if (!t) return; e.preventDefault(); scrollTo({ top: t.getBoundingClientRect().top + scrollY - bar.offsetHeight - sub.offsetHeight + 1, behavior: "smooth" }); });
+  addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd(); setTimeout(upd, 300);
+})();
+
+(function () {
+  var s = document.querySelector("[data-gf1]"); if (!s) return;
+  var rows = s.querySelectorAll(".fr"), sc = s.querySelectorAll(".scr"), cur = 0, T = null, DUR = 4500, reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function go(i) { cur = i; rows.forEach(function (r, k) { r.classList.remove("on"); void r.offsetWidth; r.classList.toggle("on", k === i); }); sc.forEach(function (x, k) { x.classList.toggle("on", k === i); }); }
+  function tick() { clearTimeout(T); if (reduce || s.classList.contains("paused")) return; T = setTimeout(function () { go((cur + 1) % rows.length); tick(); }, DUR); }
+  rows.forEach(function (r, k) { r.addEventListener("click", function () { go(k); tick(); }); });
+  s.addEventListener("mouseenter", function () { s.classList.add("paused"); clearTimeout(T); });
+  s.addEventListener("mouseleave", function () { s.classList.remove("paused"); tick(); });
+  if (window.IntersectionObserver) new IntersectionObserver(function (e) { if (e[0].isIntersecting) { go(cur); tick(); } else clearTimeout(T); }).observe(s); else tick();
+})();
+
+(function () {
+  var s = document.querySelector("[data-gfeat]"); if (!s) return;
+  var fs = s.querySelectorAll(".f"), sc = s.querySelectorAll(".scr");
+  function upd() { var mid = window.innerHeight * (window.innerWidth <= 760 ? .72 : .5), best = 0, bd = 1e9; fs.forEach(function (f, i) { var r = f.getBoundingClientRect(), d = Math.abs(r.top + r.height / 2 - mid); if (d < bd) { bd = d; best = i; } }); fs.forEach(function (f, i) { f.classList.toggle("on", i === best); }); sc.forEach(function (x, i) { x.classList.toggle("on", i === best); }); }
+  window.addEventListener("scroll", upd, { passive: true }); window.addEventListener("resize", upd); upd();
+})();
+(function () {
+  var URL0 = "https://play.solitairecash.com/", pm = null, fr = null, last = null;
+  function desk() { return window.innerWidth > 760 && !(window.matchMedia && matchMedia("(pointer: coarse)").matches); }
+  function build() {
+    pm = document.createElement("div"); pm.className = "pm"; pm.hidden = true; pm.setAttribute("role", "dialog"); pm.setAttribute("aria-modal", "true"); pm.setAttribute("aria-label", "Solitaire Cash");
+    pm.innerHTML = '<div class="pmw"><div class="pmp"><div class="pms"><iframe title="Solitaire Cash" allow="autoplay; fullscreen"></iframe><div class="pmf"><b>Ready<br>to play?</b><p>The game opens in a new tab here.</p><a class="pmo" href="' + URL0 + '" target="_blank" rel="noopener">Open the game <span aria-hidden="true">↗</span></a></div></div></div>'
+      + '<div class="pmbar"><button type="button" class="pmx">Close <span aria-hidden="true">✕</span></button><a class="pmo" href="' + URL0 + '" target="_blank" rel="noopener">Full screen <span aria-hidden="true">↗</span></a></div></div>';
+    document.body.appendChild(pm); fr = pm.querySelector("iframe");
+    pm.addEventListener("click", function (e) { if (e.target === pm || e.target.closest(".pmx")) close(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && pm && !pm.hidden) close(); });
+    document.addEventListener("securitypolicyviolation", function (e) { if (pm && (e.violatedDirective || "").indexOf("frame") > -1) pm.classList.add("blocked"); });
+  }
+  function open() {
+    if (!pm) build(); last = document.activeElement;
+    if (!fr.src) fr.src = URL0;
+    pm.hidden = false; document.documentElement.style.overflow = "hidden";
+    requestAnimationFrame(function () { pm.classList.add("on"); pm.querySelector(".pmx").focus(); });
+  }
+  function close() { pm.classList.remove("on"); document.documentElement.style.overflow = ""; setTimeout(function () { pm.hidden = true; }, 300); if (last) last.focus(); }
+  /* on desktop the game links become buttons, so only the phone popup opens (no extra tab) */
+  function sync() {
+    var d = desk();
+    document.querySelectorAll('a[href^="https://play.solitairecash.com"], a[data-href]').forEach(function (a) {
+      if (a.closest(".pm")) return;
+      if (d && a.hasAttribute("href")) { a.setAttribute("data-href", a.getAttribute("href")); a.removeAttribute("href"); a.removeAttribute("target"); a.setAttribute("role", "button"); a.tabIndex = 0; }
+      else if (!d && a.hasAttribute("data-href")) { a.setAttribute("href", a.getAttribute("data-href")); a.setAttribute("target", "_blank"); a.removeAttribute("role"); a.removeAttribute("tabindex"); }
+    });
+  }
+  sync(); setTimeout(sync, 300); setTimeout(sync, 1500); window.addEventListener("resize", sync);
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-href]:not([href])");
+    if (!a || a.closest(".pm")) return;
+    e.preventDefault(); e.stopPropagation(); open();
+  }, true);
+  document.addEventListener("keydown", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-href]:not([href])");
+    if (a && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); open(); }
+  });
+})();
+(function () {
+  var st = document.querySelector(".gh .gstage"), sp = document.querySelector(".gh .gbig span"); if (!st || !sp) return;
+  function fit() { sp.style.fontSize = ""; var mob = window.innerWidth <= 760, W = st.clientWidth, H = st.clientHeight, b = sp.getBoundingClientRect(), k = Math.min(W * (mob ? .9 : .94) / b.width, H * (mob ? .42 : .5) / b.height); var fs = parseFloat(getComputedStyle(sp).fontSize) * k; sp.style.fontSize = fs.toFixed(1) + "px"; }
+  fit(); window.addEventListener("resize", fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); setTimeout(fit, 400);
+})();
+</script>
+<script>
+(function () {
+  var g = document.querySelector('.g3d'); if (!g) return;
+  var kind = g.classList.contains('card') ? 'card' : g.classList.contains('ball') ? 'ball' : 'bub';
+  var spin = g.querySelector('.spin'), kids = [].slice.call(g.querySelectorAll('.bb i')), offs = [0, 120, 240];
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var base = reduce ? 0 : ({ card: .85, ball: 1, bub: .7 })[kind];
+  var ay = kind === 'card' ? -20 : 0, ax = 0, vy = base, vx = 0, drag = false, sx = 0, sy = 0, lx = 0, ly = 0, moved = 0;
+  requestAnimationFrame(function () { g.classList.add('on'); });
+  function draw() {
+    spin.style.transform = 'rotateX(' + ax.toFixed(2) + 'deg) rotateY(' + ay.toFixed(2) + 'deg)';
+    for (var i = 0; i < kids.length; i++) kids[i].style.transform = 'rotateY(' + (-(ay + offs[i])).toFixed(2) + 'deg) rotateX(' + (-ax).toFixed(2) + 'deg)';
+  }
+  var last = 0;
+  function tick(now) {
+    var k = last ? Math.min(3, (now - last) / 16.67) : 1; last = now;
+    if (!drag) {
+      ay += vy * k; vy += (base - vy) * .025 * k;
+      ax += vx * k; vx *= Math.pow(.9, k); ax *= Math.pow(.94, k);
+    }
+    draw(); requestAnimationFrame(tick);
+  }
+  g.addEventListener('pointerdown', function (e) {
+    drag = true; moved = 0; sx = lx = e.clientX; sy = ly = e.clientY; g.classList.add('drag');
+    try { g.setPointerCapture(e.pointerId); } catch (_) {}
+  });
+  g.addEventListener('pointermove', function (e) {
+    if (!drag) return;
+    var dx = e.clientX - lx, dy = e.clientY - ly; lx = e.clientX; ly = e.clientY;
+    moved += Math.abs(dx) + Math.abs(dy);
+    ay += dx * .7; vy = dx * .7;
+    ax = Math.max(-70, Math.min(70, ax - dy * .5)); vx = -dy * .3;
+  });
+  function up() {
+    if (!drag) return; drag = false; g.classList.remove('drag');
+    if (moved < 6) vy += (vy >= 0 ? 1 : -1) * (kind === 'card' ? 16 : 22);
+  }
+  g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up);
+  draw(); requestAnimationFrame(tick);
+})();
 </script>
